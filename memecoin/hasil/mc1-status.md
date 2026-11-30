@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T16:05:53Z)
+# MC1 status perekam memecoin (2026-11-30T17:18:04Z)
 
-- Token dilacak: **554** (baru run ini: 41); trade awal tersimpan: 289 token (run ini 25)
-- Snapshot run ini: 533/545; panggilan GT 38, Dexscreener 19, gagal 0
+- Token dilacak: **594** (baru run ini: 53); trade awal tersimpan: 302 token (run ini 20)
+- Snapshot run ini: 510/531; panggilan GT 33, Dexscreener 18, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 48; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 51; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,15 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 43 (selesai 36, terbuka 7, selesai untung 4)
-- Modal terpakai Rp8,600,000; uang sudah kembali Rp5,296,216 (posisi terbuka belum dihitung); kas tersisa Rp1,696,216 dari modal Rp5,000,000
+- Posisi: 44 (selesai 39, terbuka 5, selesai untung 5)
+- Modal terpakai Rp8,800,000; uang sudah kembali Rp5,578,075 (posisi terbuka belum dihitung); kas tersisa Rp1,778,075 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T01:51:02Z | Bully / SOL `MkjKUZ…` | BELI | 0.0001078 | 12.12 |
-| 2026-11-30T01:51:02Z | GROKTIMUS / TSLAx `4uA8Hh…` | BELI | 0.0001713 | 12.12 |
-| 2026-11-30T02:55:49Z | Peepleware / WBTC `9zb9J8…` | BELI | 7.407e-05 | 12.12 |
-| 2026-11-30T02:55:49Z | SOLBRO / SOL `FsptCE…` | STOP | 6.676e-05 | 7.9 |
 | 2026-11-30T05:28:12Z | Fortnite2 / SOL `Ht6NzH…` | TP2 | 0.0008956 | 12.68 |
 | 2026-11-30T05:28:12Z | Peepleware / WBTC `9zb9J8…` | STOP | 1.305e-05 | 2.01 |
 | 2026-11-30T06:52:20Z | Bully / SOL `MkjKUZ…` | TP1 | 0.0002344 | 12.41 |
@@ -57,3 +53,7 @@
 | 2026-11-30T16:05:53Z | GROKTIMUS / TSLAx `4uA8Hh…` | STOP | 0.0001022 | 6.81 |
 | 2026-11-30T16:05:53Z | RIKU / SOL `CST6ai…` | STOP | 6.664e-05 | 6.3 |
 | 2026-11-30T16:05:53Z | CASHBULL / SOL `DpbR6Z…` | BELI | 0.0001927 | 12.12 |
+| 2026-11-30T17:18:04Z | Bully / SOL `MkjKUZ…` | TRAIL | 0.0001882 | 9.96 |
+| 2026-11-30T17:18:04Z | NPC / SOL `F1oKTH…` | STOP | 3.945e-05 | 7.01 |
+| 2026-11-30T17:18:04Z | CASHBULL / SOL `DpbR6Z…` | STOP | 1.784e-06 | 0.11 |
+| 2026-11-30T17:18:04Z | INFINITE / SOL `daKZvB…` | BELI | 0.0003994 | 12.12 |
