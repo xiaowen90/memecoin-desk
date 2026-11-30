@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T11:14:14Z)
+# MC1 status perekam memecoin (2026-11-30T12:27:08Z)
 
-- Token dilacak: **423** (baru run ini: 20); trade awal tersimpan: 205 token (run ini 7)
-- Snapshot run ini: 409/430; panggilan GT 20, Dexscreener 15, gagal 0
+- Token dilacak: **458** (baru run ini: 35); trade awal tersimpan: 230 token (run ini 25)
+- Snapshot run ini: 380/387; panggilan GT 38, Dexscreener 13, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 27; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 34; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -28,11 +28,10 @@
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
 - Posisi: 39 (selesai 30, terbuka 9, selesai untung 2)
-- Modal terpakai Rp7,800,000; uang sudah kembali Rp4,399,144 (posisi terbuka belum dihitung); kas tersisa Rp1,599,144 dari modal Rp5,000,000
+- Modal terpakai Rp7,800,000; uang sudah kembali Rp4,595,150 (posisi terbuka belum dihitung); kas tersisa Rp1,795,150 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-29T14:02:27Z | STEADY / SOL `AvvXpC…` | TP2 | 0.000473 | 14.06 |
 | 2026-11-29T14:02:27Z | RocketX / SOL `E61Dz1…` | STOP | 2.526e-05 | 2.25 |
 | 2026-11-29T16:45:30Z | offer / SOL `B4RqTT…` | STOP | 7.33e-05 | 7.24 |
 | 2026-11-29T16:45:30Z | MemeGuys / SOL `5psLpC…` | BELI | 0.0004264 | 12.12 |
@@ -57,3 +56,4 @@
 | 2026-11-30T09:59:27Z | KarenBench / SOL `DT8L41…` | STOP | 2.827e-08 | 0.0 |
 | 2026-11-30T09:59:27Z | fuck / SOL `26fMXK…` | TP1 | 0.0001515 | 16.69 |
 | 2026-11-30T09:59:27Z | fuck / SOL `4tE4fQ…` | BELI | 0.0001476 | 12.12 |
+| 2026-11-30T12:27:08Z | fuck / SOL `4tE4fQ…` | TP1 | 0.0003072 | 11.88 |
