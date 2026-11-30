@@ -1,16 +1,15 @@
-# MC1 status perekam memecoin (2026-11-30T13:54:46Z)
+# MC1 status perekam memecoin (2026-11-30T14:59:23Z)
 
-- Token dilacak: **495** (baru run ini: 38); trade awal tersimpan: 254 token (run ini 25)
-- Snapshot run ini: 419/431; panggilan GT 38, Dexscreener 15, gagal 0
+- Token dilacak: **514** (baru run ini: 31); trade awal tersimpan: 264 token (run ini 17)
+- Snapshot run ini: 433/451; panggilan GT 30, Dexscreener 16, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 39; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 41; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
 | ATX / SOL `Ya9PEJ…` | pumpswap | 0.9 | $3,290,717,552 | $3,361,122,557 | 1,263,632.9× |
-| 币安人生模拟 / SOL `G4Y6TE…` | pumpswap | 3.1 | $17,313 | $19,680 | 282,533.8× |
 | KAI / SOL `G2ZDG8…` | pumpswap | 259.9 | $2,806,746 | $2,955,625 | 1,743.4× |
 | SIS / SOL `ZeWQZa…` | pumpswap | 707.2 | $3,099,933 | $3,155,316 | 1,595.0× |
 | Hoppy / SOL `CFX1gH…` | pumpswap | 143.1 | $1,163,574 | $1,293,347 | 897.3× |
@@ -24,18 +23,15 @@
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
 | PGRPUNK / SOL `H3Lqmn…` | pumpswap | 2.4 | $37,402 | $73,559 | 52.5× |
+| P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 41 (selesai 30, terbuka 11, selesai untung 2)
-- Modal terpakai Rp8,200,000; uang sudah kembali Rp4,595,150 (posisi terbuka belum dihitung); kas tersisa Rp1,395,150 dari modal Rp5,000,000
+- Posisi: 42 (selesai 33, terbuka 9, selesai untung 4)
+- Modal terpakai Rp8,400,000; uang sudah kembali Rp4,953,305 (posisi terbuka belum dihitung); kas tersisa Rp1,553,305 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-29T16:45:30Z | MemeGuys / SOL `5psLpC…` | BELI | 0.0004264 | 12.12 |
-| 2026-11-29T19:53:06Z | MoonBoy / SPCX `GXjSWD…` | TRAIL | 0.0006628 | 11.72 |
-| 2026-11-29T19:53:06Z | MemeGuys / SOL `5psLpC…` | STOP | 1.607e-06 | 0.04 |
-| 2026-11-29T19:53:06Z | Solve / SOL `22xfCg…` | BELI | 0.0002138 | 12.12 |
 | 2026-11-29T22:46:11Z | DEXDATA / SOL `63jDWW…` | STOP | 0.0001526 | 7.22 |
 | 2026-11-29T22:46:11Z | Fortnite2 / SOL `Ht6NzH…` | TP1 | 0.0004217 | 11.94 |
 | 2026-11-30T01:51:02Z | Solve / SOL `22xfCg…` | STOP | 0.0001398 | 7.46 |
@@ -57,3 +53,7 @@
 | 2026-11-30T12:27:08Z | fuck / SOL `4tE4fQ…` | TP1 | 0.0003072 | 11.88 |
 | 2026-11-30T13:54:46Z | Blade / SOL `3mPV9J…` | BELI | 5.302e-05 | 12.12 |
 | 2026-11-30T13:54:46Z | RIKU / SOL `CST6ai…` | BELI | 0.0001208 | 12.12 |
+| 2026-11-30T14:59:23Z | Fortnite2 / SOL `Ht6NzH…` | TRAIL | 0.000339 | 4.8 |
+| 2026-11-30T14:59:23Z | fuck / SOL `26fMXK…` | MATI | 0.0001507 | 16.6 |
+| 2026-11-30T14:59:23Z | Datacat / SOL `Gvonn2…` | BELI | 9.27e-05 | 12.12 |
+| 2026-11-30T14:59:23Z | Blade / SOL `3mPV9J…` | STOP | 1.436e-06 | 0.31 |
