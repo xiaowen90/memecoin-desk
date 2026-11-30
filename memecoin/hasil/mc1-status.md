@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T21:26:45Z)
+# MC1 status perekam memecoin (2026-11-30T22:39:26Z)
 
-- Token dilacak: **673** (baru run ini: 18); trade awal tersimpan: 352 token (run ini 7)
-- Snapshot run ini: 581/591; panggilan GT 20, Dexscreener 20, gagal 0
+- Token dilacak: **693** (baru run ini: 20); trade awal tersimpan: 364 token (run ini 12)
+- Snapshot run ini: 606/621; panggilan GT 25, Dexscreener 21, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 58; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 59; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 46 (selesai 44, terbuka 2, selesai untung 7)
-- Modal terpakai Rp9,200,000; uang sudah kembali Rp6,042,614 (posisi terbuka belum dihitung); kas tersisa Rp1,842,614 dari modal Rp5,000,000
+- Posisi: 46 (selesai 45, terbuka 1, selesai untung 8)
+- Modal terpakai Rp9,200,000; uang sudah kembali Rp6,221,540 (posisi terbuka belum dihitung); kas tersisa Rp2,021,540 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T09:59:27Z | KarenBench / SOL `DT8L41…` | STOP | 2.827e-08 | 0.0 |
 | 2026-11-30T09:59:27Z | fuck / SOL `26fMXK…` | TP1 | 0.0001515 | 16.69 |
 | 2026-11-30T09:59:27Z | fuck / SOL `4tE4fQ…` | BELI | 0.0001476 | 12.12 |
 | 2026-11-30T12:27:08Z | fuck / SOL `4tE4fQ…` | TP1 | 0.0003072 | 11.88 |
@@ -57,3 +56,4 @@
 | 2026-11-30T20:27:26Z | CATE / SOL `BpUbtK…` | STOP | 7.069e-09 | 0.0 |
 | 2026-11-30T21:26:45Z | fuck / SOL `4tE4fQ…` | TRAIL | 0.0002097 | 8.11 |
 | 2026-11-30T21:26:45Z | INFINITE / SOL `EXpmFF…` | STOP | 2.986e-09 | 0.0 |
+| 2026-11-30T22:39:26Z | STEADY / SOL `AvvXpC…` | TRAIL | 0.0003649 | 10.84 |
