@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T20:27:26Z)
+# MC1 status perekam memecoin (2026-11-30T21:26:45Z)
 
-- Token dilacak: **655** (baru run ini: 28); trade awal tersimpan: 345 token (run ini 20)
-- Snapshot run ini: 259/266; panggilan GT 33, Dexscreener 9, gagal 0
+- Token dilacak: **673** (baru run ini: 18); trade awal tersimpan: 352 token (run ini 7)
+- Snapshot run ini: 581/591; panggilan GT 20, Dexscreener 20, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 20; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 58; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 46 (selesai 42, terbuka 4, selesai untung 6)
-- Modal terpakai Rp9,200,000; uang sudah kembali Rp5,908,806 (posisi terbuka belum dihitung); kas tersisa Rp1,708,806 dari modal Rp5,000,000
+- Posisi: 46 (selesai 44, terbuka 2, selesai untung 7)
+- Modal terpakai Rp9,200,000; uang sudah kembali Rp6,042,614 (posisi terbuka belum dihitung); kas tersisa Rp1,842,614 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T08:40:50Z | fuck / SOL `26fMXK…` | BELI | 5.182e-05 | 12.12 |
-| 2026-11-30T08:40:50Z | DUCK / SOL `7jx6yA…` | BELI | 0.0001075 | 12.12 |
 | 2026-11-30T09:59:27Z | KarenBench / SOL `DT8L41…` | STOP | 2.827e-08 | 0.0 |
 | 2026-11-30T09:59:27Z | fuck / SOL `26fMXK…` | TP1 | 0.0001515 | 16.69 |
 | 2026-11-30T09:59:27Z | fuck / SOL `4tE4fQ…` | BELI | 0.0001476 | 12.12 |
@@ -57,3 +55,5 @@
 | 2026-11-30T19:37:55Z | INFINITE / SOL `EXpmFF…` | BELI | 5.167e-05 | 12.12 |
 | 2026-11-30T19:37:55Z | CATE / SOL `BpUbtK…` | BELI | 5.396e-05 | 12.12 |
 | 2026-11-30T20:27:26Z | CATE / SOL `BpUbtK…` | STOP | 7.069e-09 | 0.0 |
+| 2026-11-30T21:26:45Z | fuck / SOL `4tE4fQ…` | TRAIL | 0.0002097 | 8.11 |
+| 2026-11-30T21:26:45Z | INFINITE / SOL `EXpmFF…` | STOP | 2.986e-09 | 0.0 |
