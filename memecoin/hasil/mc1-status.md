@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T17:18:04Z)
+# MC1 status perekam memecoin (2026-11-30T18:25:59Z)
 
-- Token dilacak: **594** (baru run ini: 53); trade awal tersimpan: 302 token (run ini 20)
-- Snapshot run ini: 510/531; panggilan GT 33, Dexscreener 18, gagal 0
+- Token dilacak: **623** (baru run ini: 29); trade awal tersimpan: 324 token (run ini 22)
+- Snapshot run ini: 546/557; panggilan GT 35, Dexscreener 19, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 51; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 52; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 44 (selesai 39, terbuka 5, selesai untung 5)
-- Modal terpakai Rp8,800,000; uang sudah kembali Rp5,578,075 (posisi terbuka belum dihitung); kas tersisa Rp1,778,075 dari modal Rp5,000,000
+- Posisi: 44 (selesai 40, terbuka 4, selesai untung 6)
+- Modal terpakai Rp8,800,000; uang sudah kembali Rp5,789,587 (posisi terbuka belum dihitung); kas tersisa Rp1,989,587 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T05:28:12Z | Fortnite2 / SOL `Ht6NzH…` | TP2 | 0.0008956 | 12.68 |
 | 2026-11-30T05:28:12Z | Peepleware / WBTC `9zb9J8…` | STOP | 1.305e-05 | 2.01 |
 | 2026-11-30T06:52:20Z | Bully / SOL `MkjKUZ…` | TP1 | 0.0002344 | 12.41 |
 | 2026-11-30T08:40:50Z | NPC / SOL `F1oKTH…` | BELI | 6.422e-05 | 12.12 |
@@ -57,3 +56,4 @@
 | 2026-11-30T17:18:04Z | NPC / SOL `F1oKTH…` | STOP | 3.945e-05 | 7.01 |
 | 2026-11-30T17:18:04Z | CASHBULL / SOL `DpbR6Z…` | STOP | 1.784e-06 | 0.11 |
 | 2026-11-30T17:18:04Z | INFINITE / SOL `daKZvB…` | BELI | 0.0003994 | 12.12 |
+| 2026-11-30T18:25:59Z | Datacat / SOL `Gvonn2…` | MATI | 0.0001041 | 12.82 |
