@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T08:40:50Z)
+# MC1 status perekam memecoin (2026-11-30T09:59:27Z)
 
-- Token dilacak: **372** (baru run ini: 31); trade awal tersimpan: 182 token (run ini 19)
-- Snapshot run ini: 306/331; panggilan GT 32, Dexscreener 12, gagal 0
+- Token dilacak: **416** (baru run ini: 44); trade awal tersimpan: 204 token (run ini 22)
+- Snapshot run ini: 337/346; panggilan GT 35, Dexscreener 12, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 25; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 28; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,14 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 38 (selesai 29, terbuka 9, selesai untung 2)
-- Modal terpakai Rp7,600,000; uang sudah kembali Rp4,123,760 (posisi terbuka belum dihitung); kas tersisa Rp1,523,760 dari modal Rp5,000,000
+- Posisi: 39 (selesai 30, terbuka 9, selesai untung 2)
+- Modal terpakai Rp7,800,000; uang sudah kembali Rp4,399,144 (posisi terbuka belum dihitung); kas tersisa Rp1,599,144 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-29T05:04:00Z | CEO / SOL `FfpFYB…` | BELI | 0.0003992 | 12.12 |
-| 2026-11-29T05:04:00Z | Fortnite2 / SOL `Ht6NzH…` | BELI | 0.0002016 | 12.12 |
-| 2026-11-29T10:51:49Z | RocketX / SOL `E61Dz1…` | BELI | 0.0001281 | 12.12 |
 | 2026-11-29T14:02:27Z | STEADY / SOL `AvvXpC…` | TP2 | 0.000473 | 14.06 |
 | 2026-11-29T14:02:27Z | RocketX / SOL `E61Dz1…` | STOP | 2.526e-05 | 2.25 |
 | 2026-11-29T16:45:30Z | offer / SOL `B4RqTT…` | STOP | 7.33e-05 | 7.24 |
@@ -57,3 +54,6 @@
 | 2026-11-30T08:40:50Z | KarenBench / SOL `DT8L41…` | BELI | 9.427e-05 | 12.12 |
 | 2026-11-30T08:40:50Z | fuck / SOL `26fMXK…` | BELI | 5.182e-05 | 12.12 |
 | 2026-11-30T08:40:50Z | DUCK / SOL `7jx6yA…` | BELI | 0.0001075 | 12.12 |
+| 2026-11-30T09:59:27Z | KarenBench / SOL `DT8L41…` | STOP | 2.827e-08 | 0.0 |
+| 2026-11-30T09:59:27Z | fuck / SOL `26fMXK…` | TP1 | 0.0001515 | 16.69 |
+| 2026-11-30T09:59:27Z | fuck / SOL `4tE4fQ…` | BELI | 0.0001476 | 12.12 |
