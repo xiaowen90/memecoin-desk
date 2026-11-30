@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T14:59:23Z)
+# MC1 status perekam memecoin (2026-11-30T16:05:53Z)
 
-- Token dilacak: **514** (baru run ini: 31); trade awal tersimpan: 264 token (run ini 17)
-- Snapshot run ini: 433/451; panggilan GT 30, Dexscreener 16, gagal 0
+- Token dilacak: **554** (baru run ini: 41); trade awal tersimpan: 289 token (run ini 25)
+- Snapshot run ini: 533/545; panggilan GT 38, Dexscreener 19, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 41; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 48; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -19,23 +19,19 @@
 | Grodia / SOL `6HS1ae…` | pumpswap | 604.5 | $563,883 | $578,592 | 389.0× |
 | NORFEATH / SOL `3gmFG4…` | pumpswap | 1035.9 | $410,448 | $434,527 | 238.0× |
 | Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
+| 焦绿猫 / SOL `7rJtXJ…` | pumpswap | 5.2 | $9,222 | $3,618 | 111.1× |
 | MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
 | PGRPUNK / SOL `H3Lqmn…` | pumpswap | 2.4 | $37,402 | $73,559 | 52.5× |
-| P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 42 (selesai 33, terbuka 9, selesai untung 4)
-- Modal terpakai Rp8,400,000; uang sudah kembali Rp4,953,305 (posisi terbuka belum dihitung); kas tersisa Rp1,553,305 dari modal Rp5,000,000
+- Posisi: 43 (selesai 36, terbuka 7, selesai untung 4)
+- Modal terpakai Rp8,600,000; uang sudah kembali Rp5,296,216 (posisi terbuka belum dihitung); kas tersisa Rp1,696,216 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-29T22:46:11Z | DEXDATA / SOL `63jDWW…` | STOP | 0.0001526 | 7.22 |
-| 2026-11-29T22:46:11Z | Fortnite2 / SOL `Ht6NzH…` | TP1 | 0.0004217 | 11.94 |
-| 2026-11-30T01:51:02Z | Solve / SOL `22xfCg…` | STOP | 0.0001398 | 7.46 |
-| 2026-11-30T01:51:02Z | SOLBRO / SOL `FsptCE…` | BELI | 9.648e-05 | 12.12 |
 | 2026-11-30T01:51:02Z | Bully / SOL `MkjKUZ…` | BELI | 0.0001078 | 12.12 |
 | 2026-11-30T01:51:02Z | GROKTIMUS / TSLAx `4uA8Hh…` | BELI | 0.0001713 | 12.12 |
 | 2026-11-30T02:55:49Z | Peepleware / WBTC `9zb9J8…` | BELI | 7.407e-05 | 12.12 |
@@ -57,3 +53,7 @@
 | 2026-11-30T14:59:23Z | fuck / SOL `26fMXK…` | MATI | 0.0001507 | 16.6 |
 | 2026-11-30T14:59:23Z | Datacat / SOL `Gvonn2…` | BELI | 9.27e-05 | 12.12 |
 | 2026-11-30T14:59:23Z | Blade / SOL `3mPV9J…` | STOP | 1.436e-06 | 0.31 |
+| 2026-11-30T16:05:53Z | CEO / SOL `FfpFYB…` | STOP | 0.0002684 | 7.67 |
+| 2026-11-30T16:05:53Z | GROKTIMUS / TSLAx `4uA8Hh…` | STOP | 0.0001022 | 6.81 |
+| 2026-11-30T16:05:53Z | RIKU / SOL `CST6ai…` | STOP | 6.664e-05 | 6.3 |
+| 2026-11-30T16:05:53Z | CASHBULL / SOL `DpbR6Z…` | BELI | 0.0001927 | 12.12 |
