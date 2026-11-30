@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T01:51:02Z)
+# MC1 status perekam memecoin (2026-11-30T02:55:49Z)
 
-- Token dilacak: **257** (baru run ini: 25); trade awal tersimpan: 101 token (run ini 10)
-- Snapshot run ini: 196/202; panggilan GT 23, Dexscreener 7, gagal 0
+- Token dilacak: **268** (baru run ini: 24); trade awal tersimpan: 113 token (run ini 18)
+- Snapshot run ini: 252/273; panggilan GT 31, Dexscreener 10, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 15; token dengan harga maks dibersihkan: 2
+- Snapshot ditolak saringan kewajaran run ini: 16; token dengan harga maks dibersihkan: 2
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 33 (selesai 27, terbuka 6, selesai untung 2)
-- Modal terpakai Rp6,600,000; uang sudah kembali Rp3,546,289 (posisi terbuka belum dihitung); kas tersisa Rp1,946,289 dari modal Rp5,000,000
+- Posisi: 34 (selesai 28, terbuka 6, selesai untung 2)
+- Modal terpakai Rp6,800,000; uang sudah kembali Rp3,676,618 (posisi terbuka belum dihitung); kas tersisa Rp1,876,618 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-28T22:42:42Z | XRP1000 / SOL `BeE2fe…` | BELI | 0.0001291 | 12.12 |
-| 2026-11-28T22:42:42Z | offer / SOL `B4RqTT…` | BELI | 0.0001156 | 12.12 |
 | 2026-11-28T22:42:42Z | USAID / SOL `H8c9Nv…` | BELI | 0.0003207 | 12.12 |
 | 2026-11-28T22:42:42Z | Artcoin / SOL `HnRPNw…` | STOP | 0.0001448 | 5.23 |
 | 2026-11-28T22:42:42Z | nelson / SOL `ChMSoi…` | BELI | 0.0003004 | 12.12 |
@@ -57,3 +55,5 @@
 | 2026-11-30T01:51:02Z | SOLBRO / SOL `FsptCE…` | BELI | 9.648e-05 | 12.12 |
 | 2026-11-30T01:51:02Z | Bully / SOL `MkjKUZ…` | BELI | 0.0001078 | 12.12 |
 | 2026-11-30T01:51:02Z | GROKTIMUS / TSLAx `4uA8Hh…` | BELI | 0.0001713 | 12.12 |
+| 2026-11-30T02:55:49Z | Peepleware / WBTC `9zb9J8…` | BELI | 7.407e-05 | 12.12 |
+| 2026-11-30T02:55:49Z | SOLBRO / SOL `FsptCE…` | STOP | 6.676e-05 | 7.9 |
