@@ -1,0 +1,50 @@
+{
+  "_catatan": "Subproject 2 memecoin. Paper saja (aturan keras 1). Semua angka F0 diambil dari arsip #35 (coinbiopsy, Dawn/Cove) dan BELUM teruji.",
+  "temukan": {
+    "gt_new_pages": 10,
+    "gt_trending_pages": 3,
+    "min_fdv_lacak": 5000,
+    "maks_lacak": 4000,
+    "maks_umur_hari": 45
+  },
+  "rekam_trade": {
+    "maks_umur_menit": 120,
+    "min_fdv": 15000,
+    "min_beli_1jam": 30,
+    "maks_per_run": 25
+  },
+  "jadwal_snapshot_menit": {
+    "0-6j": 0,
+    "6-48j": 55,
+    "2-7h": 235
+  },
+  "umur_final_hari": 7,
+  "paper_f0": {
+    "modal_idr": 5000000,
+    "kurs_idr_per_usd": 16500,
+    "ukuran_idr": 200000,
+    "maks_posisi_terbuka": 20,
+    "filter": {
+      "fdv_min": 50000,
+      "fdv_maks": 500000,
+      "likuiditas_min": 15000,
+      "volume_24j_min": 25000,
+      "umur_menit_min": 5,
+      "umur_menit_maks": 1440,
+      "beli_1jam_min": 100
+    },
+    "biaya_per_sisi": 0.03,
+    "stop": -0.3,
+    "tp1": {
+      "naik": 1.0,
+      "jual": 0.5
+    },
+    "tp2": {
+      "naik": 3.0,
+      "jual": 0.25
+    },
+    "trailing_runner": 0.4,
+    "maks_hari": 7
+  },
+  "_hemat": "Pindah ke repo publik memecoin-desk 30 Nov 2026: menit Actions tak terbatas, kembali tiap 15 menit."
+}

@@ -1,0 +1,20 @@
+{
+ "waktu": "2026-11-29T22:46:11Z",
+ "dilacak": 233,
+ "trade_token": 91,
+ "paper": {
+  "posisi_total": 30,
+  "selesai": 26,
+  "terbuka": 4,
+  "menang_selesai": 2,
+  "modal_terpakai_idr": 6000000,
+  "uang_kembali_idr": 3423130,
+  "kas_idr": 2423130
+ },
+ "stat": {
+  "panggilan_gt": 16,
+  "panggilan_ds": 9,
+  "gagal": 0,
+  "snap_aneh": 16
+ }
+}

@@ -1,0 +1,49 @@
+name: MC1 rekam memecoin + paper F0 (tiap 15 menit)
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mc1-rekam
+  cancel-in-progress: false
+
+jobs:
+  rekam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Ambil state dari cache
+        uses: actions/cache/restore@v4
+        with:
+          path: memecoin/state
+          key: mc1-state-${{ github.run_id }}
+          restore-keys: mc1-state-
+
+      - name: Jalankan perekam
+        run: python3 memecoin/mc1_rekam.py
+
+      - name: Simpan state ke cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: memecoin/state
+          key: mc1-state-${{ github.run_id }}
+
+      - name: Simpan hasil ke repo
+        run: |
+          git config user.name "desk-bot"
+          git config user.email "desk-bot@users.noreply.github.com"
+          git add memecoin/data memecoin/hasil/mc1-status.md memecoin/hasil/mc1-status.json 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "MC1 memecoin $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
+          git pull --rebase origin main && git push

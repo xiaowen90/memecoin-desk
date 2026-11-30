@@ -1,0 +1,59 @@
+# MC1 status perekam memecoin (2026-11-29T22:46:11Z)
+
+- Token dilacak: **233** (baru run ini: 19); trade awal tersimpan: 91 token (run ini 9)
+- Snapshot run ini: 229/249; panggilan GT 16, Dexscreener 9, gagal 0
+- Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
+
+- Snapshot ditolak saringan kewajaran run ini: 16; token dengan harga maks dibersihkan: 2
+## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
+
+| Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
+|---|---|---|---|---|---|
+| ATX / SOL `Ya9PEJ…` | pumpswap | 0.9 | $3,290,717,552 | $3,361,122,557 | 1,263,632.9× |
+| 币安人生模拟 / SOL `G4Y6TE…` | pumpswap | 3.1 | $17,313 | $19,680 | 282,533.8× |
+| PALMHEAT / SOL `5b1cWW…` | fluxbeam | 2.4 | $127,353 | $883,521 | 15,236.2× |
+| Gold / SOL `FrEHEF…` | pumpswap | 5.0 | $6,770 | $8,472 | 9,535.1× |
+| KAI / SOL `G2ZDG8…` | pumpswap | 259.9 | $2,806,746 | $2,955,625 | 1,743.4× |
+| SIS / SOL `ZeWQZa…` | pumpswap | 707.2 | $3,099,933 | $3,155,316 | 1,595.0× |
+| Hoppy / SOL `CFX1gH…` | pumpswap | 143.1 | $1,163,574 | $1,293,347 | 897.3× |
+| Memeball / SOL `9G9Ssh…` | pumpswap | 271.3 | $819,973 | $2,015,118 | 858.9× |
+| BITCOINU / SOL `ATbAsd…` | pumpswap | 553.4 | $1,126,984 | $1,261,785 | 691.1× |
+| MemeGuys / SOL `5psLpC…` | pumpswap | 283.6 | $755,111 | $766,980 | 477.2× |
+| Grodia / SOL `6HS1ae…` | pumpswap | 604.5 | $563,883 | $578,592 | 389.0× |
+| NORFEATH / SOL `3gmFG4…` | pumpswap | 1035.9 | $410,448 | $434,527 | 238.0× |
+| Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
+| MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
+| PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
+
+## Paper F0 (virtual, aturan arsip #35, belum teruji)
+
+- Posisi: 30 (selesai 26, terbuka 4, selesai untung 2)
+- Modal terpakai Rp6,000,000; uang sudah kembali Rp3,423,130 (posisi terbuka belum dihitung); kas tersisa Rp2,423,130 dari modal Rp5,000,000
+
+| Waktu (UTC) | Token | Aksi | Harga | USD |
+|---|---|---|---|---|
+| 2026-11-28T16:46:49Z | STEADY / SOL `AvvXpC…` | BELI | 9.603e-05 | 12.12 |
+| 2026-11-28T19:52:18Z | STEADY / SOL `AvvXpC…` | TP1 | 0.000332 | 19.73 |
+| 2026-11-28T19:52:18Z | Artcoin / SOL `HnRPNw…` | BELI | 0.0003161 | 12.12 |
+| 2026-11-28T22:42:42Z | BITCOINU / SOL `ATbAsd…` | BELI | 0.0003041 | 12.12 |
+| 2026-11-28T22:42:42Z | XRP1000 / SOL `BeE2fe…` | BELI | 0.0001291 | 12.12 |
+| 2026-11-28T22:42:42Z | offer / SOL `B4RqTT…` | BELI | 0.0001156 | 12.12 |
+| 2026-11-28T22:42:42Z | USAID / SOL `H8c9Nv…` | BELI | 0.0003207 | 12.12 |
+| 2026-11-28T22:42:42Z | Artcoin / SOL `HnRPNw…` | STOP | 0.0001448 | 5.23 |
+| 2026-11-28T22:42:42Z | nelson / SOL `ChMSoi…` | BELI | 0.0003004 | 12.12 |
+| 2026-11-29T02:12:03Z | BITCOINU / SOL `ATbAsd…` | STOP | 8.706e-05 | 3.27 |
+| 2026-11-29T02:12:03Z | XRP1000 / SOL `BeE2fe…` | STOP | 8.946e-05 | 7.91 |
+| 2026-11-29T02:12:03Z | USAID / SOL `H8c9Nv…` | STOP | 5.902e-05 | 2.1 |
+| 2026-11-29T02:12:03Z | nelson / SOL `ChMSoi…` | STOP | 0.000198 | 7.52 |
+| 2026-11-29T05:04:00Z | CEO / SOL `FfpFYB…` | BELI | 0.0003992 | 12.12 |
+| 2026-11-29T05:04:00Z | Fortnite2 / SOL `Ht6NzH…` | BELI | 0.0002016 | 12.12 |
+| 2026-11-29T10:51:49Z | RocketX / SOL `E61Dz1…` | BELI | 0.0001281 | 12.12 |
+| 2026-11-29T14:02:27Z | STEADY / SOL `AvvXpC…` | TP2 | 0.000473 | 14.06 |
+| 2026-11-29T14:02:27Z | RocketX / SOL `E61Dz1…` | STOP | 2.526e-05 | 2.25 |
+| 2026-11-29T16:45:30Z | offer / SOL `B4RqTT…` | STOP | 7.33e-05 | 7.24 |
+| 2026-11-29T16:45:30Z | MemeGuys / SOL `5psLpC…` | BELI | 0.0004264 | 12.12 |
+| 2026-11-29T19:53:06Z | MoonBoy / SPCX `GXjSWD…` | TRAIL | 0.0006628 | 11.72 |
+| 2026-11-29T19:53:06Z | MemeGuys / SOL `5psLpC…` | STOP | 1.607e-06 | 0.04 |
+| 2026-11-29T19:53:06Z | Solve / SOL `22xfCg…` | BELI | 0.0002138 | 12.12 |
+| 2026-11-29T22:46:11Z | DEXDATA / SOL `63jDWW…` | STOP | 0.0001526 | 7.22 |
+| 2026-11-29T22:46:11Z | Fortnite2 / SOL `Ht6NzH…` | TP1 | 0.0004217 | 11.94 |
