@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T02:55:49Z)
+# MC1 status perekam memecoin (2026-11-30T04:04:48Z)
 
-- Token dilacak: **268** (baru run ini: 24); trade awal tersimpan: 113 token (run ini 18)
-- Snapshot run ini: 252/273; panggilan GT 31, Dexscreener 10, gagal 0
+- Token dilacak: **296** (baru run ini: 29); trade awal tersimpan: 133 token (run ini 21)
+- Snapshot run ini: 228/233; panggilan GT 34, Dexscreener 8, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 16; token dengan harga maks dibersihkan: 2
+- Snapshot ditolak saringan kewajaran run ini: 18; token dengan harga maks dibersihkan: 2
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
