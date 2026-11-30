@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T06:52:20Z)
+# MC1 status perekam memecoin (2026-11-30T08:40:50Z)
 
-- Token dilacak: **365** (baru run ini: 51); trade awal tersimpan: 172 token (run ini 25)
-- Snapshot run ini: 355/363; panggilan GT 38, Dexscreener 13, gagal 0
+- Token dilacak: **372** (baru run ini: 31); trade awal tersimpan: 182 token (run ini 19)
+- Snapshot run ini: 306/331; panggilan GT 32, Dexscreener 12, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 25; token dengan harga maks dibersihkan: 1
+- Snapshot ditolak saringan kewajaran run ini: 25; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,15 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 34 (selesai 29, terbuka 5, selesai untung 2)
-- Modal terpakai Rp6,800,000; uang sudah kembali Rp4,123,760 (posisi terbuka belum dihitung); kas tersisa Rp2,323,760 dari modal Rp5,000,000
+- Posisi: 38 (selesai 29, terbuka 9, selesai untung 2)
+- Modal terpakai Rp7,600,000; uang sudah kembali Rp4,123,760 (posisi terbuka belum dihitung); kas tersisa Rp1,523,760 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-29T02:12:03Z | BITCOINU / SOL `ATbAsd…` | STOP | 8.706e-05 | 3.27 |
-| 2026-11-29T02:12:03Z | XRP1000 / SOL `BeE2fe…` | STOP | 8.946e-05 | 7.91 |
-| 2026-11-29T02:12:03Z | USAID / SOL `H8c9Nv…` | STOP | 5.902e-05 | 2.1 |
-| 2026-11-29T02:12:03Z | nelson / SOL `ChMSoi…` | STOP | 0.000198 | 7.52 |
 | 2026-11-29T05:04:00Z | CEO / SOL `FfpFYB…` | BELI | 0.0003992 | 12.12 |
 | 2026-11-29T05:04:00Z | Fortnite2 / SOL `Ht6NzH…` | BELI | 0.0002016 | 12.12 |
 | 2026-11-29T10:51:49Z | RocketX / SOL `E61Dz1…` | BELI | 0.0001281 | 12.12 |
@@ -57,3 +53,7 @@
 | 2026-11-30T05:28:12Z | Fortnite2 / SOL `Ht6NzH…` | TP2 | 0.0008956 | 12.68 |
 | 2026-11-30T05:28:12Z | Peepleware / WBTC `9zb9J8…` | STOP | 1.305e-05 | 2.01 |
 | 2026-11-30T06:52:20Z | Bully / SOL `MkjKUZ…` | TP1 | 0.0002344 | 12.41 |
+| 2026-11-30T08:40:50Z | NPC / SOL `F1oKTH…` | BELI | 6.422e-05 | 12.12 |
+| 2026-11-30T08:40:50Z | KarenBench / SOL `DT8L41…` | BELI | 9.427e-05 | 12.12 |
+| 2026-11-30T08:40:50Z | fuck / SOL `26fMXK…` | BELI | 5.182e-05 | 12.12 |
+| 2026-11-30T08:40:50Z | DUCK / SOL `7jx6yA…` | BELI | 0.0001075 | 12.12 |
