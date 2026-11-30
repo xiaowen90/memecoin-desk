@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T19:37:55Z)
+# MC1 status perekam memecoin (2026-11-30T20:27:26Z)
 
-- Token dilacak: **641** (baru run ini: 18); trade awal tersimpan: 333 token (run ini 9)
-- Snapshot run ini: 555/565; panggilan GT 22, Dexscreener 19, gagal 0
+- Token dilacak: **655** (baru run ini: 28); trade awal tersimpan: 345 token (run ini 20)
+- Snapshot run ini: 259/266; panggilan GT 33, Dexscreener 9, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 52; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 20; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -21,18 +21,17 @@
 | Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
 | 焦绿猫 / SOL `7rJtXJ…` | pumpswap | 5.2 | $9,222 | $3,618 | 111.1× |
 | MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
+| WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 99.2× |
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
-| PGRPUNK / SOL `H3Lqmn…` | pumpswap | 2.4 | $37,402 | $73,559 | 52.5× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 46 (selesai 41, terbuka 5, selesai untung 6)
-- Modal terpakai Rp9,200,000; uang sudah kembali Rp5,908,782 (posisi terbuka belum dihitung); kas tersisa Rp1,708,782 dari modal Rp5,000,000
+- Posisi: 46 (selesai 42, terbuka 4, selesai untung 6)
+- Modal terpakai Rp9,200,000; uang sudah kembali Rp5,908,806 (posisi terbuka belum dihitung); kas tersisa Rp1,708,806 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T08:40:50Z | KarenBench / SOL `DT8L41…` | BELI | 9.427e-05 | 12.12 |
 | 2026-11-30T08:40:50Z | fuck / SOL `26fMXK…` | BELI | 5.182e-05 | 12.12 |
 | 2026-11-30T08:40:50Z | DUCK / SOL `7jx6yA…` | BELI | 0.0001075 | 12.12 |
 | 2026-11-30T09:59:27Z | KarenBench / SOL `DT8L41…` | STOP | 2.827e-08 | 0.0 |
@@ -57,3 +56,4 @@
 | 2026-11-30T19:37:55Z | DUCK / SOL `7jx6yA…` | STOP | 6.803e-05 | 7.22 |
 | 2026-11-30T19:37:55Z | INFINITE / SOL `EXpmFF…` | BELI | 5.167e-05 | 12.12 |
 | 2026-11-30T19:37:55Z | CATE / SOL `BpUbtK…` | BELI | 5.396e-05 | 12.12 |
+| 2026-11-30T20:27:26Z | CATE / SOL `BpUbtK…` | STOP | 7.069e-09 | 0.0 |
