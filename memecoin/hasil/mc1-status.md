@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-29T22:46:11Z)
+# MC1 status perekam memecoin (2026-11-30T01:51:02Z)
 
-- Token dilacak: **233** (baru run ini: 19); trade awal tersimpan: 91 token (run ini 9)
-- Snapshot run ini: 229/249; panggilan GT 16, Dexscreener 9, gagal 0
+- Token dilacak: **257** (baru run ini: 25); trade awal tersimpan: 101 token (run ini 10)
+- Snapshot run ini: 196/202; panggilan GT 23, Dexscreener 7, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 16; token dengan harga maks dibersihkan: 2
+- Snapshot ditolak saringan kewajaran run ini: 15; token dengan harga maks dibersihkan: 2
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,15 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 30 (selesai 26, terbuka 4, selesai untung 2)
-- Modal terpakai Rp6,000,000; uang sudah kembali Rp3,423,130 (posisi terbuka belum dihitung); kas tersisa Rp2,423,130 dari modal Rp5,000,000
+- Posisi: 33 (selesai 27, terbuka 6, selesai untung 2)
+- Modal terpakai Rp6,600,000; uang sudah kembali Rp3,546,289 (posisi terbuka belum dihitung); kas tersisa Rp1,946,289 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-28T16:46:49Z | STEADY / SOL `AvvXpC…` | BELI | 9.603e-05 | 12.12 |
-| 2026-11-28T19:52:18Z | STEADY / SOL `AvvXpC…` | TP1 | 0.000332 | 19.73 |
-| 2026-11-28T19:52:18Z | Artcoin / SOL `HnRPNw…` | BELI | 0.0003161 | 12.12 |
-| 2026-11-28T22:42:42Z | BITCOINU / SOL `ATbAsd…` | BELI | 0.0003041 | 12.12 |
 | 2026-11-28T22:42:42Z | XRP1000 / SOL `BeE2fe…` | BELI | 0.0001291 | 12.12 |
 | 2026-11-28T22:42:42Z | offer / SOL `B4RqTT…` | BELI | 0.0001156 | 12.12 |
 | 2026-11-28T22:42:42Z | USAID / SOL `H8c9Nv…` | BELI | 0.0003207 | 12.12 |
@@ -57,3 +53,7 @@
 | 2026-11-29T19:53:06Z | Solve / SOL `22xfCg…` | BELI | 0.0002138 | 12.12 |
 | 2026-11-29T22:46:11Z | DEXDATA / SOL `63jDWW…` | STOP | 0.0001526 | 7.22 |
 | 2026-11-29T22:46:11Z | Fortnite2 / SOL `Ht6NzH…` | TP1 | 0.0004217 | 11.94 |
+| 2026-11-30T01:51:02Z | Solve / SOL `22xfCg…` | STOP | 0.0001398 | 7.46 |
+| 2026-11-30T01:51:02Z | SOLBRO / SOL `FsptCE…` | BELI | 9.648e-05 | 12.12 |
+| 2026-11-30T01:51:02Z | Bully / SOL `MkjKUZ…` | BELI | 0.0001078 | 12.12 |
+| 2026-11-30T01:51:02Z | GROKTIMUS / TSLAx `4uA8Hh…` | BELI | 0.0001713 | 12.12 |
