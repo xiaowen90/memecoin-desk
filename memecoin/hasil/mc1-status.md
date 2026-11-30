@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T05:28:12Z)
+# MC1 status perekam memecoin (2026-11-30T06:52:20Z)
 
-- Token dilacak: **317** (baru run ini: 37); trade awal tersimpan: 149 token (run ini 25)
-- Snapshot run ini: 248/264; panggilan GT 38, Dexscreener 9, gagal 0
+- Token dilacak: **365** (baru run ini: 51); trade awal tersimpan: 172 token (run ini 25)
+- Snapshot run ini: 355/363; panggilan GT 38, Dexscreener 13, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 18; token dengan harga maks dibersihkan: 1
+- Snapshot ditolak saringan kewajaran run ini: 25; token dengan harga maks dibersihkan: 1
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -28,11 +28,10 @@
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
 - Posisi: 34 (selesai 29, terbuka 5, selesai untung 2)
-- Modal terpakai Rp6,800,000; uang sudah kembali Rp3,918,987 (posisi terbuka belum dihitung); kas tersisa Rp2,118,987 dari modal Rp5,000,000
+- Modal terpakai Rp6,800,000; uang sudah kembali Rp4,123,760 (posisi terbuka belum dihitung); kas tersisa Rp2,323,760 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-28T22:42:42Z | nelson / SOL `ChMSoi…` | BELI | 0.0003004 | 12.12 |
 | 2026-11-29T02:12:03Z | BITCOINU / SOL `ATbAsd…` | STOP | 8.706e-05 | 3.27 |
 | 2026-11-29T02:12:03Z | XRP1000 / SOL `BeE2fe…` | STOP | 8.946e-05 | 7.91 |
 | 2026-11-29T02:12:03Z | USAID / SOL `H8c9Nv…` | STOP | 5.902e-05 | 2.1 |
@@ -57,3 +56,4 @@
 | 2026-11-30T02:55:49Z | SOLBRO / SOL `FsptCE…` | STOP | 6.676e-05 | 7.9 |
 | 2026-11-30T05:28:12Z | Fortnite2 / SOL `Ht6NzH…` | TP2 | 0.0008956 | 12.68 |
 | 2026-11-30T05:28:12Z | Peepleware / WBTC `9zb9J8…` | STOP | 1.305e-05 | 2.01 |
+| 2026-11-30T06:52:20Z | Bully / SOL `MkjKUZ…` | TP1 | 0.0002344 | 12.41 |
