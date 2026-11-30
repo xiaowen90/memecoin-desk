@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T22:39:26Z)
+# MC1 status perekam memecoin (2026-11-30T23:40:13Z)
 
-- Token dilacak: **693** (baru run ini: 20); trade awal tersimpan: 364 token (run ini 12)
-- Snapshot run ini: 606/621; panggilan GT 25, Dexscreener 21, gagal 0
+- Token dilacak: **685** (baru run ini: 11); trade awal tersimpan: 358 token (run ini 3)
+- Snapshot run ini: 599/625; panggilan GT 16, Dexscreener 21, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 59; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 58; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 46 (selesai 45, terbuka 1, selesai untung 8)
-- Modal terpakai Rp9,200,000; uang sudah kembali Rp6,221,540 (posisi terbuka belum dihitung); kas tersisa Rp2,021,540 dari modal Rp5,000,000
+- Posisi: 48 (selesai 45, terbuka 3, selesai untung 8)
+- Modal terpakai Rp9,600,000; uang sudah kembali Rp6,221,540 (posisi terbuka belum dihitung); kas tersisa Rp1,621,540 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T09:59:27Z | fuck / SOL `26fMXK…` | TP1 | 0.0001515 | 16.69 |
-| 2026-11-30T09:59:27Z | fuck / SOL `4tE4fQ…` | BELI | 0.0001476 | 12.12 |
 | 2026-11-30T12:27:08Z | fuck / SOL `4tE4fQ…` | TP1 | 0.0003072 | 11.88 |
 | 2026-11-30T13:54:46Z | Blade / SOL `3mPV9J…` | BELI | 5.302e-05 | 12.12 |
 | 2026-11-30T13:54:46Z | RIKU / SOL `CST6ai…` | BELI | 0.0001208 | 12.12 |
@@ -57,3 +55,5 @@
 | 2026-11-30T21:26:45Z | fuck / SOL `4tE4fQ…` | TRAIL | 0.0002097 | 8.11 |
 | 2026-11-30T21:26:45Z | INFINITE / SOL `EXpmFF…` | STOP | 2.986e-09 | 0.0 |
 | 2026-11-30T22:39:26Z | STEADY / SOL `AvvXpC…` | TRAIL | 0.0003649 | 10.84 |
+| 2026-11-30T23:40:13Z | 🟢 / SOL `G4wWqs…` | BELI | 0.0001325 | 12.12 |
+| 2026-11-30T23:40:13Z | geeg / SOL `FFGYqq…` | BELI | 6.846e-05 | 12.12 |
