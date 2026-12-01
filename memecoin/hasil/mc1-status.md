@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T07:31:07Z)
+# MC1 status perekam memecoin (2026-12-01T10:20:02Z)
 
-- Token dilacak: **673** (baru run ini: 26); trade awal tersimpan: 355 token (run ini 18)
-- Snapshot run ini: 581/670; panggilan GT 31, Dexscreener 23, gagal 0
+- Token dilacak: **652** (baru run ini: 45); trade awal tersimpan: 346 token (run ini 24)
+- Snapshot run ini: 618/701; panggilan GT 37, Dexscreener 24, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 54; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 56; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -19,22 +19,19 @@
 | NORFEATH / SOL `3gmFG4…` | pumpswap | 1035.9 | $410,448 | $434,527 | 238.0× |
 | INFINITE / SOL `4eB3Hc…` | pumpswap | 3.7 | $12,324 | $4,118 | 139.1× |
 | Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
-| 焦绿猫 / SOL `7rJtXJ…` | pumpswap | 5.2 | $9,222 | $3,618 | 111.1× |
 | MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
 | WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 99.2× |
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
+| PGRPUNK / SOL `H3Lqmn…` | pumpswap | 2.4 | $37,402 | $73,559 | 52.5× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 51 (selesai 47, terbuka 4, selesai untung 8)
-- Modal terpakai Rp10,200,000; uang sudah kembali Rp6,395,206 (posisi terbuka belum dihitung); kas tersisa Rp1,195,206 dari modal Rp5,000,000
+- Posisi: 53 (selesai 48, terbuka 5, selesai untung 8)
+- Modal terpakai Rp10,600,000; uang sudah kembali Rp6,497,683 (posisi terbuka belum dihitung); kas tersisa Rp897,683 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T14:59:23Z | Datacat / SOL `Gvonn2…` | BELI | 9.27e-05 | 12.12 |
-| 2026-11-30T14:59:23Z | Blade / SOL `3mPV9J…` | STOP | 1.436e-06 | 0.31 |
-| 2026-11-30T16:05:53Z | CEO / SOL `FfpFYB…` | STOP | 0.0002684 | 7.67 |
 | 2026-11-30T16:05:53Z | GROKTIMUS / TSLAx `4uA8Hh…` | STOP | 0.0001022 | 6.81 |
 | 2026-11-30T16:05:53Z | RIKU / SOL `CST6ai…` | STOP | 6.664e-05 | 6.3 |
 | 2026-11-30T16:05:53Z | CASHBULL / SOL `DpbR6Z…` | BELI | 0.0001927 | 12.12 |
@@ -57,3 +54,6 @@
 | 2026-12-01T07:31:07Z | FOLD / SOL `E25hS1…` | BELI | 0.0001033 | 12.12 |
 | 2026-12-01T07:31:07Z | LMSM / SOL `8i7J5P…` | STOP | 5.223e-05 | 5.26 |
 | 2026-12-01T07:31:07Z | MUGFOLD / SOL `DKR9X6…` | BELI | 0.0001064 | 12.12 |
+| 2026-12-01T10:20:02Z | MUGFOLD / SOL `DKR9X6…` | STOP | 5.789e-05 | 6.21 |
+| 2026-12-01T10:20:02Z | GATEBREAKE / SOL `CiPW8u…` | BELI | 0.0001848 | 12.12 |
+| 2026-12-01T10:20:02Z | KRUSTY / SOL `6dsryD…` | BELI | 6.393e-05 | 12.12 |
