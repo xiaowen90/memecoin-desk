@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T14:52:53Z)
+# MC1 status perekam memecoin (2026-12-01T16:51:48Z)
 
-- Token dilacak: **639** (baru run ini: 29); trade awal tersimpan: 340 token (run ini 12)
-- Snapshot run ini: 570/651; panggilan GT 25, Dexscreener 22, gagal 0
+- Token dilacak: **606** (baru run ini: 27); trade awal tersimpan: 324 token (run ini 18)
+- Snapshot run ini: 486/589; panggilan GT 31, Dexscreener 20, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 51; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 39; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -23,17 +23,15 @@
 | WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 99.2× |
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
-| PGRPUNK / SOL `H3Lqmn…` | pumpswap | 2.4 | $37,402 | $73,559 | 52.5× |
+| P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 54 (selesai 50, terbuka 4, selesai untung 8)
-- Modal terpakai Rp10,800,000; uang sudah kembali Rp6,599,629 (posisi terbuka belum dihitung); kas tersisa Rp799,629 dari modal Rp5,000,000
+- Posisi: 55 (selesai 51, terbuka 4, selesai untung 8)
+- Modal terpakai Rp11,000,000; uang sudah kembali Rp6,718,875 (posisi terbuka belum dihitung); kas tersisa Rp718,875 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T17:18:04Z | Bully / SOL `MkjKUZ…` | TRAIL | 0.0001882 | 9.96 |
-| 2026-11-30T17:18:04Z | NPC / SOL `F1oKTH…` | STOP | 3.945e-05 | 7.01 |
 | 2026-11-30T17:18:04Z | CASHBULL / SOL `DpbR6Z…` | STOP | 1.784e-06 | 0.11 |
 | 2026-11-30T17:18:04Z | INFINITE / SOL `daKZvB…` | BELI | 0.0003994 | 12.12 |
 | 2026-11-30T18:25:59Z | Datacat / SOL `Gvonn2…` | MATI | 0.0001041 | 12.82 |
@@ -57,3 +55,5 @@
 | 2026-12-01T12:43:40Z | GATEBREAKE / SOL `CiPW8u…` | STOP | 2.378e-06 | 0.15 |
 | 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
 | 2026-12-01T14:52:53Z | KRUSTY / SOL `6dsryD…` | STOP | 3.378e-05 | 6.03 |
+| 2026-12-01T16:51:48Z | FOLD / SOL `E25hS1…` | STOP | 6.54e-05 | 7.23 |
+| 2026-12-01T16:51:48Z | PEGE / SOL `3SGauS…` | BELI | 0.0003599 | 12.12 |
