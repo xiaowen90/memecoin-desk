@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-01T00:44:20Z",
- "dilacak": 710,
- "trade_token": 370,
+ "waktu": "2026-12-01T02:58:03Z",
+ "dilacak": 706,
+ "trade_token": 375,
  "paper": {
   "posisi_total": 48,
   "selesai": 46,
@@ -12,9 +12,9 @@
   "kas_idr": 1708379
  },
  "stat": {
-  "panggilan_gt": 25,
-  "panggilan_ds": 24,
+  "panggilan_gt": 36,
+  "panggilan_ds": 23,
   "gagal": 0,
-  "snap_aneh": 60
+  "snap_aneh": 64
  }
 }
