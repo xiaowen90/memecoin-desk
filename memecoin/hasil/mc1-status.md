@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-11-30T23:40:13Z)
+# MC1 status perekam memecoin (2026-12-01T00:44:20Z)
 
-- Token dilacak: **685** (baru run ini: 11); trade awal tersimpan: 358 token (run ini 3)
-- Snapshot run ini: 599/625; panggilan GT 16, Dexscreener 21, gagal 0
+- Token dilacak: **710** (baru run ini: 26); trade awal tersimpan: 370 token (run ini 12)
+- Snapshot run ini: 680/692; panggilan GT 25, Dexscreener 24, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 58; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 60; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -16,8 +16,8 @@
 | Memeball / SOL `9G9Ssh…` | pumpswap | 271.3 | $819,973 | $2,015,118 | 858.9× |
 | BITCOINU / SOL `ATbAsd…` | pumpswap | 553.4 | $1,126,984 | $1,261,785 | 691.1× |
 | MemeGuys / SOL `5psLpC…` | pumpswap | 283.6 | $755,111 | $766,980 | 477.2× |
-| Grodia / SOL `6HS1ae…` | pumpswap | 604.5 | $563,883 | $578,592 | 389.0× |
 | NORFEATH / SOL `3gmFG4…` | pumpswap | 1035.9 | $410,448 | $434,527 | 238.0× |
+| INFINITE / SOL `4eB3Hc…` | pumpswap | 3.7 | $12,324 | $4,118 | 139.1× |
 | Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
 | 焦绿猫 / SOL `7rJtXJ…` | pumpswap | 5.2 | $9,222 | $3,618 | 111.1× |
 | MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 48 (selesai 45, terbuka 3, selesai untung 8)
-- Modal terpakai Rp9,600,000; uang sudah kembali Rp6,221,540 (posisi terbuka belum dihitung); kas tersisa Rp1,621,540 dari modal Rp5,000,000
+- Posisi: 48 (selesai 46, terbuka 2, selesai untung 8)
+- Modal terpakai Rp9,600,000; uang sudah kembali Rp6,308,379 (posisi terbuka belum dihitung); kas tersisa Rp1,708,379 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T12:27:08Z | fuck / SOL `4tE4fQ…` | TP1 | 0.0003072 | 11.88 |
 | 2026-11-30T13:54:46Z | Blade / SOL `3mPV9J…` | BELI | 5.302e-05 | 12.12 |
 | 2026-11-30T13:54:46Z | RIKU / SOL `CST6ai…` | BELI | 0.0001208 | 12.12 |
 | 2026-11-30T14:59:23Z | Fortnite2 / SOL `Ht6NzH…` | TRAIL | 0.000339 | 4.8 |
@@ -57,3 +56,4 @@
 | 2026-11-30T22:39:26Z | STEADY / SOL `AvvXpC…` | TRAIL | 0.0003649 | 10.84 |
 | 2026-11-30T23:40:13Z | 🟢 / SOL `G4wWqs…` | BELI | 0.0001325 | 12.12 |
 | 2026-11-30T23:40:13Z | geeg / SOL `FFGYqq…` | BELI | 6.846e-05 | 12.12 |
+| 2026-12-01T00:44:20Z | 🟢 / SOL `G4wWqs…` | STOP | 6.109e-05 | 5.26 |
