@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T12:43:40Z)
+# MC1 status perekam memecoin (2026-12-01T14:52:53Z)
 
-- Token dilacak: **641** (baru run ini: 34); trade awal tersimpan: 348 token (run ini 25)
-- Snapshot run ini: 530/610; panggilan GT 38, Dexscreener 21, gagal 0
+- Token dilacak: **639** (baru run ini: 29); trade awal tersimpan: 340 token (run ini 12)
+- Snapshot run ini: 570/651; panggilan GT 25, Dexscreener 22, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 49; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 51; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 54 (selesai 49, terbuka 5, selesai untung 8)
-- Modal terpakai Rp10,800,000; uang sudah kembali Rp6,500,107 (posisi terbuka belum dihitung); kas tersisa Rp700,107 dari modal Rp5,000,000
+- Posisi: 54 (selesai 50, terbuka 4, selesai untung 8)
+- Modal terpakai Rp10,800,000; uang sudah kembali Rp6,599,629 (posisi terbuka belum dihitung); kas tersisa Rp799,629 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T16:05:53Z | CASHBULL / SOL `DpbR6Z…` | BELI | 0.0001927 | 12.12 |
 | 2026-11-30T17:18:04Z | Bully / SOL `MkjKUZ…` | TRAIL | 0.0001882 | 9.96 |
 | 2026-11-30T17:18:04Z | NPC / SOL `F1oKTH…` | STOP | 3.945e-05 | 7.01 |
 | 2026-11-30T17:18:04Z | CASHBULL / SOL `DpbR6Z…` | STOP | 1.784e-06 | 0.11 |
@@ -57,3 +56,4 @@
 | 2026-12-01T10:20:02Z | KRUSTY / SOL `6dsryD…` | BELI | 6.393e-05 | 12.12 |
 | 2026-12-01T12:43:40Z | GATEBREAKE / SOL `CiPW8u…` | STOP | 2.378e-06 | 0.15 |
 | 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
+| 2026-12-01T14:52:53Z | KRUSTY / SOL `6dsryD…` | STOP | 3.378e-05 | 6.03 |
