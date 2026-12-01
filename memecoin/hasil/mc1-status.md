@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T05:02:34Z)
+# MC1 status perekam memecoin (2026-12-01T07:31:07Z)
 
-- Token dilacak: **718** (baru run ini: 36); trade awal tersimpan: 375 token (run ini 17)
-- Snapshot run ini: 687/729; panggilan GT 30, Dexscreener 25, gagal 0
+- Token dilacak: **673** (baru run ini: 26); trade awal tersimpan: 355 token (run ini 18)
+- Snapshot run ini: 581/670; panggilan GT 31, Dexscreener 23, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 62; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 54; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,14 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 49 (selesai 46, terbuka 3, selesai untung 8)
-- Modal terpakai Rp9,800,000; uang sudah kembali Rp6,308,379 (posisi terbuka belum dihitung); kas tersisa Rp1,508,379 dari modal Rp5,000,000
+- Posisi: 51 (selesai 47, terbuka 4, selesai untung 8)
+- Modal terpakai Rp10,200,000; uang sudah kembali Rp6,395,206 (posisi terbuka belum dihitung); kas tersisa Rp1,195,206 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T13:54:46Z | RIKU / SOL `CST6ai…` | BELI | 0.0001208 | 12.12 |
-| 2026-11-30T14:59:23Z | Fortnite2 / SOL `Ht6NzH…` | TRAIL | 0.000339 | 4.8 |
-| 2026-11-30T14:59:23Z | fuck / SOL `26fMXK…` | MATI | 0.0001507 | 16.6 |
 | 2026-11-30T14:59:23Z | Datacat / SOL `Gvonn2…` | BELI | 9.27e-05 | 12.12 |
 | 2026-11-30T14:59:23Z | Blade / SOL `3mPV9J…` | STOP | 1.436e-06 | 0.31 |
 | 2026-11-30T16:05:53Z | CEO / SOL `FfpFYB…` | STOP | 0.0002684 | 7.67 |
@@ -57,3 +54,6 @@
 | 2026-11-30T23:40:13Z | geeg / SOL `FFGYqq…` | BELI | 6.846e-05 | 12.12 |
 | 2026-12-01T00:44:20Z | 🟢 / SOL `G4wWqs…` | STOP | 6.109e-05 | 5.26 |
 | 2026-12-01T05:02:34Z | LMSM / SOL `8i7J5P…` | BELI | 0.0001133 | 12.12 |
+| 2026-12-01T07:31:07Z | FOLD / SOL `E25hS1…` | BELI | 0.0001033 | 12.12 |
+| 2026-12-01T07:31:07Z | LMSM / SOL `8i7J5P…` | STOP | 5.223e-05 | 5.26 |
+| 2026-12-01T07:31:07Z | MUGFOLD / SOL `DKR9X6…` | BELI | 0.0001064 | 12.12 |
