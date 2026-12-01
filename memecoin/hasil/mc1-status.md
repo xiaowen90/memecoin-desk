@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T20:59:31Z)
+# MC1 status perekam memecoin (2026-12-01T22:43:25Z)
 
-- Token dilacak: **546** (baru run ini: 18); trade awal tersimpan: 293 token (run ini 11)
-- Snapshot run ini: 431/509; panggilan GT 24, Dexscreener 17, gagal 0
+- Token dilacak: **519** (baru run ini: 16); trade awal tersimpan: 282 token (run ini 12)
+- Snapshot run ini: 391/465; panggilan GT 25, Dexscreener 16, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 37; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 34; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,14 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 57 (selesai 53, terbuka 4, selesai untung 8)
-- Modal terpakai Rp11,400,000; uang sudah kembali Rp6,956,898 (posisi terbuka belum dihitung); kas tersisa Rp556,898 dari modal Rp5,000,000
+- Posisi: 59 (selesai 54, terbuka 5, selesai untung 9)
+- Modal terpakai Rp11,800,000; uang sudah kembali Rp7,097,111 (posisi terbuka belum dihitung); kas tersisa Rp297,111 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T19:37:55Z | CATE / SOL `BpUbtK…` | BELI | 5.396e-05 | 12.12 |
-| 2026-11-30T20:27:26Z | CATE / SOL `BpUbtK…` | STOP | 7.069e-09 | 0.0 |
-| 2026-11-30T21:26:45Z | fuck / SOL `4tE4fQ…` | TRAIL | 0.0002097 | 8.11 |
 | 2026-11-30T21:26:45Z | INFINITE / SOL `EXpmFF…` | STOP | 2.986e-09 | 0.0 |
 | 2026-11-30T22:39:26Z | STEADY / SOL `AvvXpC…` | TRAIL | 0.0003649 | 10.84 |
 | 2026-11-30T23:40:13Z | 🟢 / SOL `G4wWqs…` | BELI | 0.0001325 | 12.12 |
@@ -57,3 +54,6 @@
 | 2026-12-01T18:52:35Z | Gold / SOL `3hAJen…` | BELI | 7.644e-05 | 12.12 |
 | 2026-12-01T20:59:31Z | Gold / SOL `3hAJen…` | STOP | 1.611e-08 | 0.0 |
 | 2026-12-01T20:59:31Z | BAG / SOL `4g7EmE…` | BELI | 7.638e-05 | 12.12 |
+| 2026-12-01T22:43:25Z | DELIA / SOL `3gZmTY…` | TRAIL | 0.0001196 | 8.5 |
+| 2026-12-01T22:43:25Z | AI / SOL `ckwRoL…` | BELI | 8.062e-05 | 12.12 |
+| 2026-12-01T22:43:25Z | WEIRDCORE / SOL `5Bca3o…` | BELI | 0.0001785 | 12.12 |
