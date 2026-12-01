@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T10:20:02Z)
+# MC1 status perekam memecoin (2026-12-01T12:43:40Z)
 
-- Token dilacak: **652** (baru run ini: 45); trade awal tersimpan: 346 token (run ini 24)
-- Snapshot run ini: 618/701; panggilan GT 37, Dexscreener 24, gagal 0
+- Token dilacak: **641** (baru run ini: 34); trade awal tersimpan: 348 token (run ini 25)
+- Snapshot run ini: 530/610; panggilan GT 38, Dexscreener 21, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 56; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 49; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 53 (selesai 48, terbuka 5, selesai untung 8)
-- Modal terpakai Rp10,600,000; uang sudah kembali Rp6,497,683 (posisi terbuka belum dihitung); kas tersisa Rp897,683 dari modal Rp5,000,000
+- Posisi: 54 (selesai 49, terbuka 5, selesai untung 8)
+- Modal terpakai Rp10,800,000; uang sudah kembali Rp6,500,107 (posisi terbuka belum dihitung); kas tersisa Rp700,107 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T16:05:53Z | GROKTIMUS / TSLAx `4uA8Hh…` | STOP | 0.0001022 | 6.81 |
-| 2026-11-30T16:05:53Z | RIKU / SOL `CST6ai…` | STOP | 6.664e-05 | 6.3 |
 | 2026-11-30T16:05:53Z | CASHBULL / SOL `DpbR6Z…` | BELI | 0.0001927 | 12.12 |
 | 2026-11-30T17:18:04Z | Bully / SOL `MkjKUZ…` | TRAIL | 0.0001882 | 9.96 |
 | 2026-11-30T17:18:04Z | NPC / SOL `F1oKTH…` | STOP | 3.945e-05 | 7.01 |
@@ -57,3 +55,5 @@
 | 2026-12-01T10:20:02Z | MUGFOLD / SOL `DKR9X6…` | STOP | 5.789e-05 | 6.21 |
 | 2026-12-01T10:20:02Z | GATEBREAKE / SOL `CiPW8u…` | BELI | 0.0001848 | 12.12 |
 | 2026-12-01T10:20:02Z | KRUSTY / SOL `6dsryD…` | BELI | 6.393e-05 | 12.12 |
+| 2026-12-01T12:43:40Z | GATEBREAKE / SOL `CiPW8u…` | STOP | 2.378e-06 | 0.15 |
+| 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
