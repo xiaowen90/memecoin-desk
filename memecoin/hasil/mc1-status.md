@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T18:52:35Z)
+# MC1 status perekam memecoin (2026-12-01T20:59:31Z)
 
-- Token dilacak: **570** (baru run ini: 46); trade awal tersimpan: 307 token (run ini 25)
-- Snapshot run ini: 516/634; panggilan GT 38, Dexscreener 22, gagal 0
+- Token dilacak: **546** (baru run ini: 18); trade awal tersimpan: 293 token (run ini 11)
+- Snapshot run ini: 431/509; panggilan GT 24, Dexscreener 17, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 41; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 37; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 56 (selesai 52, terbuka 4, selesai untung 8)
-- Modal terpakai Rp11,200,000; uang sudah kembali Rp6,956,858 (posisi terbuka belum dihitung); kas tersisa Rp756,858 dari modal Rp5,000,000
+- Posisi: 57 (selesai 53, terbuka 4, selesai untung 8)
+- Modal terpakai Rp11,400,000; uang sudah kembali Rp6,956,898 (posisi terbuka belum dihitung); kas tersisa Rp556,898 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T19:37:55Z | DUCK / SOL `7jx6yA…` | STOP | 6.803e-05 | 7.22 |
-| 2026-11-30T19:37:55Z | INFINITE / SOL `EXpmFF…` | BELI | 5.167e-05 | 12.12 |
 | 2026-11-30T19:37:55Z | CATE / SOL `BpUbtK…` | BELI | 5.396e-05 | 12.12 |
 | 2026-11-30T20:27:26Z | CATE / SOL `BpUbtK…` | STOP | 7.069e-09 | 0.0 |
 | 2026-11-30T21:26:45Z | fuck / SOL `4tE4fQ…` | TRAIL | 0.0002097 | 8.11 |
@@ -57,3 +55,5 @@
 | 2026-12-01T18:52:35Z | PEGE / SOL `3SGauS…` | STOP | 1.786e-06 | 0.06 |
 | 2026-12-01T18:52:35Z | DELIA / SOL `3gZmTY…` | TP1 | 0.0002022 | 14.37 |
 | 2026-12-01T18:52:35Z | Gold / SOL `3hAJen…` | BELI | 7.644e-05 | 12.12 |
+| 2026-12-01T20:59:31Z | Gold / SOL `3hAJen…` | STOP | 1.611e-08 | 0.0 |
+| 2026-12-01T20:59:31Z | BAG / SOL `4g7EmE…` | BELI | 7.638e-05 | 12.12 |
