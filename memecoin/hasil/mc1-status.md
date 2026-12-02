@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-02T02:54:17Z)
+# MC1 status perekam memecoin (2026-12-02T05:00:59Z)
 
-- Token dilacak: **494** (baru run ini: 2); trade awal tersimpan: 268 token (run ini 0)
-- Snapshot run ini: 384/444; panggilan GT 13, Dexscreener 15, gagal 0
+- Token dilacak: **470** (baru run ini: 0); trade awal tersimpan: 251 token (run ini 1)
+- Snapshot run ini: 404/470; panggilan GT 14, Dexscreener 16, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 34; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 30; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 60 (selesai 57, terbuka 3, selesai untung 9)
-- Modal terpakai Rp12,000,000; uang sudah kembali Rp7,391,825 (posisi terbuka belum dihitung); kas tersisa Rp391,825 dari modal Rp5,000,000
+- Posisi: 60 (selesai 59, terbuka 1, selesai untung 9)
+- Modal terpakai Rp12,000,000; uang sudah kembali Rp7,637,856 (posisi terbuka belum dihitung); kas tersisa Rp637,856 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T00:44:20Z | 🟢 / SOL `G4wWqs…` | STOP | 6.109e-05 | 5.26 |
-| 2026-12-01T05:02:34Z | LMSM / SOL `8i7J5P…` | BELI | 0.0001133 | 12.12 |
 | 2026-12-01T07:31:07Z | FOLD / SOL `E25hS1…` | BELI | 0.0001033 | 12.12 |
 | 2026-12-01T07:31:07Z | LMSM / SOL `8i7J5P…` | STOP | 5.223e-05 | 5.26 |
 | 2026-12-01T07:31:07Z | MUGFOLD / SOL `DKR9X6…` | BELI | 0.0001064 | 12.12 |
@@ -57,3 +55,5 @@
 | 2026-12-02T00:22:29Z | geeg / SOL `FFGYqq…` | STOP | 2.47e-05 | 4.12 |
 | 2026-12-02T00:22:29Z | AI / SOL `ckwRoL…` | STOP | 3.927e-05 | 5.56 |
 | 2026-12-02T00:22:29Z | BUFFETTCOIN / SOL `4bv1Vy…` | BELI | 5.702e-05 | 12.12 |
+| 2026-12-02T05:00:59Z | BAG / SOL `4g7EmE…` | STOP | 5.483e-05 | 8.19 |
+| 2026-12-02T05:00:59Z | BUFFETTCOIN / SOL `4bv1Vy…` | STOP | 3.355e-05 | 6.72 |
