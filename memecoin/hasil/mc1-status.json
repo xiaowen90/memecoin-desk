@@ -1,5 +1,5 @@
 {
- "waktu": "2026-12-02T19:48:07Z",
+ "waktu": "2026-12-02T19:55:32Z",
  "dilacak": 251,
  "trade_token": 122,
  "paper": {
@@ -13,7 +13,31 @@
  },
  "stat": {
   "panggilan_gt": 13,
-  "panggilan_ds": 1,
-  "gagal": 0
+  "panggilan_ds": 5,
+  "gagal": 0,
+  "gt_pool": 172,
+  "lewat_fdv_kecil": 122,
+  "lewat_sudah_dilacak": 28,
+  "lewat_tua": 22,
+  "fdv_kecil_median": 0,
+  "snap_aneh": 6,
+  "f0s": {
+   "posisi_total": 0,
+   "selesai": 0,
+   "terbuka": 0,
+   "menang_selesai": 0,
+   "modal_terpakai_idr": 0,
+   "uang_kembali_idr": 0,
+   "kas_idr": 5000000
+  },
+  "acak": {
+   "posisi_total": 0,
+   "selesai": 0,
+   "terbuka": 0,
+   "menang_selesai": 0,
+   "modal_terpakai_idr": 0,
+   "uang_kembali_idr": 0,
+   "kas_idr": 5000000
+  }
  }
 }

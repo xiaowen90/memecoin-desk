@@ -1,35 +1,38 @@
-# MC1 status perekam memecoin (2026-12-02T19:48:07Z)
+# MC1 status perekam memecoin (2026-12-02T19:55:32Z)
 
-- Token dilacak: **251** (baru run ini: 1); trade awal tersimpan: 122 token (run ini 0)
-- Snapshot run ini: 4/4; panggilan GT 13, Dexscreener 1, gagal 0
+- Token dilacak: **251** (baru run ini: 0); trade awal tersimpan: 122 token (run ini 0)
+- Snapshot run ini: 106/126; panggilan GT 13, Dexscreener 5, gagal 0
+- Pool GT run ini: 172; dilewati: sudah dilacak 28, FDV < $5,000 122 (median $0), umur > 45 hari 22
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 2 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 0; token dengan harga maks dibersihkan: 0
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 7; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 6; token dengan harga maks dibersihkan: 0
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 46; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
 | WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 29.2× |
 | STEADY / SOL `AvvXpC…` | raydium | 836.0 | $66,591 | $778,262 | 11.7× |
-| Warren / SOL `9SaxcJ…` | fluxbeam | 2.4 | $93,144 | $906,646 | 9.7× |
 | Peepleware / WBTC `9zb9J8…` | pump-fun | 2.8 | $8,840 | $80,899 | 9.2× |
 | NPC / SOL `F1oKTH…` | pump-fun | 6.8 | $10,595 | $90,753 | 8.6× |
 | XRP1000 / SOL `BeE2fe…` | pumpswap | 1.1 | $35,080 | $239,889 | 6.8× |
-| DELIA / SOL `3gZmTY…` | pumpswap | 1092.0 | $35,069 | $201,838 | 5.8× |
-| SORRY / SOL `GRXyJs…` | meteora-damm-v2 | 2.8 | $50,205 | $263,735 | 5.3× |
 | simDOGE / SOL `CzZHeK…` | fluxbeam | 3.6 | $176,818 | $916,545 | 5.2× |
 | SIDOOR / SOL `zcRvzm…` | meteora-damm-v2 | 6169.1 | $196,442 | $986,388 | 5.0× |
-| FOLD / SOL `E25hS1…` | pumpswap | 1.5 | $29,525 | $139,081 | 4.7× |
 | offer / SOL `B4RqTT…` | pumpswap | 1.7 | $27,701 | $125,008 | 4.5× |
 | Fortnite2 / SOL `Ht6NzH…` | pumpswap | 346.6 | $206,786 | $895,663 | 4.3× |
 | MoonBoy / SPCX `GXjSWD…` | pumpswap | 337.5 | $323,137 | $1,302,852 | 4.0× |
 | Snowball / SOL `9TKbd3…` | pumpswap | 1539.7 | $228,296 | $826,029 | 3.6× |
+| Bully / SOL `MkjKUZ…` | pumpswap | 716.9 | $101,025 | $349,390 | 3.5× |
+| PUMPCHAN / SOL `Fo2HAw…` | pumpswap | 770.4 | $8,192,779 | $27,440,509 | 3.3× |
+| fuck / SOL `4tE4fQ…` | pumpswap | 694.4 | $135,812 | $403,083 | 3.0× |
+| FOLD / SOL `E25hS1…` | pumpswap | 1.5 | $29,525 | $139,081 | 2.7× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
 - Posisi: 63 (selesai 60, terbuka 3, selesai untung 9)
 - Modal terpakai Rp12,600,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp497,262 dari modal Rp5,000,000
+
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 0 (selesai 0, untung 0), modal Rp0, kembali Rp0; ACAK pita FDV/umur sama: posisi 0 (selesai 0, untung 0), modal Rp0, kembali Rp0
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
