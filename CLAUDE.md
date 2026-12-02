@@ -18,6 +18,9 @@ Repo publik milik Chris: riset dan paper trading memecoin Solana (spot; LP dipar
 
 ## Peta repo
 - `memecoin/mc1_rekam.py` + `memecoin/config/mc1.json`, workflow `mc1-rekam.yml` tiap 15 menit: token baru/trending Solana (GeckoTerminal), trade awal + alamat wallet, harga sampai 7 hari sejak pertama terlihat (Dexscreener), paper F0 (filter arsip #35, modal virtual Rp5 juta).
+- Sejak 3 Des 2026 (v2): satu run mengulang perekam tiap 15 menit selama ±110 menit (cron publik tertunda ±2 jam). Saringan v2: suplai tersirat (FDV/harga) tiap snapshot harus cocok < 2× dengan median snapshot sebelumnya; token dengan FDV awal > $50 jt pada umur < 60 menit tidak dilacak; label = `kelipatan_fdv` (FDV puncak / FDV awal Dexscreener) dan hanya dipakai bila `label_cocok` = 1 (rasio harga dan rasio FDV selisih < 2×).
+- Ekspor tiap 12 jam (atau input `ekspor_aktif=1`): `memecoin/data/aktif.csv.gz` (token yang masih dilacak), `memecoin/data/trades-aktif.csv.gz` (trade awal token aktif), `memecoin/hasil/paper-f0-posisi.csv` dan `paper-f0-log.csv` (jurnal paper F0).
+- `memecoin/mc2_studi.py` (workflow `mc2-mc3.yml`, harian): MC2 ciri awal pemenang vs mati + uji beli acak, MC3 wallet pembeli awal pemenang, penilaian F0 vs beli acak. Hasil `memecoin/hasil/mc2-*.md`.
 - State di cache Actions (`memecoin/state/`, tidak di-commit). `memecoin/state_seed/`: salinan state dari repo lama, hanya dipakai bila cache kosong.
 - Token final → `memecoin/data/token-<bulan>.csv`, trade awal → `memecoin/data/trades/<hari>.csv.gz`. Baris lama (sebelum saringan kewajaran 30 Nov) dengan kelipatan > 1.000 harus dibuang saat analisis.
 - Status tiap run: `memecoin/hasil/mc1-status.md/.json`. Ringkasan Telegram 08:00 WIB dikirim oleh repo trading-desk (workflow 76) yang membaca status.json publik ini; repo ini tidak menyimpan secret.

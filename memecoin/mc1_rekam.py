@@ -152,7 +152,27 @@ def snapshot(mints):
 QUOTE_UTAMA = {"SOL", "WSOL", "USDC", "USDT"}
 # Saringan kewajaran (30 Nov 2026): snapshot dengan FDV/likuiditas atau lonjakan harga yang mustahil
 # (mis. LAMBDOGE FDV $21 miliar dari pair salah) tidak dipakai untuk harga maks, checkpoint, maupun paper.
-WAJAR = {"fdv_per_liq_maks": 1000, "fdv_maks_usd": 5e9, "lonjakan_maks_per_snapshot": 1000}
+WAJAR = {"fdv_per_liq_maks": 1000, "fdv_maks_usd": 5e9, "lonjakan_maks_per_snapshot": 1000,
+         # v2 (3 Des 2026): suplai tersirat (fdv/harga) tiap snapshot harus cocok (< 2x) dengan median snapshot sebelumnya;
+         # token dengan FDV awal > $50 jt pada umur < 60 menit tidak dilacak (ATX $3,29 miliar pada 0,9 menit).
+         "suplai_selisih_maks": 2.0, "fdv_awal_maks_usd": 50e6, "fdv_awal_umur_menit": 60}
+
+
+def median(x):
+    x = sorted(x)
+    return x[len(x) // 2] if x else None
+
+
+def suplai_cocok(t, s):
+    """Kembalikan True bila suplai tersirat snapshot cocok dengan median suplai snapshot Dexscreener sebelumnya."""
+    fdv, h = s.get("fdv") or 0, s.get("harga") or 0
+    if fdv <= 0 or h <= 0:
+        return True  # tidak bisa dicek
+    ref = median(t.get("sup_ds") or [])
+    if ref is None:
+        return True
+    r = (fdv / h) / ref
+    return 1 / WAJAR["suplai_selisih_maks"] < r < WAJAR["suplai_selisih_maks"]
 
 
 def wajar(t, s):
@@ -166,7 +186,43 @@ def wajar(t, s):
     ref = t.get("harga_akhir") or t.get("harga0_ds")
     if ref and h / ref > WAJAR["lonjakan_maks_per_snapshot"]:
         return False
+    if not suplai_cocok(t, s):
+        t["snap_tak_cocok"] = t.get("snap_tak_cocok", 0) + 1
+        return False
     return True
+
+
+def label(t):
+    """Label kelipatan dari rasio FDV (Dexscreener, fallback GT) + cek cocok dengan rasio harga (selisih < 2x)."""
+    f0 = t.get("fdv0_ds") or t.get("fdv0")
+    h0 = t.get("harga0_ds") if t.get("fdv0_ds") else t.get("harga0")
+    kf = t["fdv_maks"] / f0 if f0 and t.get("fdv_maks") else None
+    kh = t["harga_maks"] / h0 if h0 and t.get("harga_maks") else None
+    cocok = bool(kf and kh and 0.5 < kh / kf < 2)
+    return kf, kh, cocok
+
+
+def bersihkan_v2(t):
+    """Satu kali (3 Des 2026): harga/fdv maks yang suplai tersiratnya tidak cocok dengan snapshot terakhir dikembalikan."""
+    if t.get("dibersihkan_v2"):
+        return
+    t["dibersihkan_v2"] = 1
+    hm, fm, ha, fa = t.get("harga_maks"), t.get("fdv_maks"), t.get("harga_akhir"), t.get("fdv_akhir")
+    if hm and fm and ha and fa:
+        r = (fm / hm) / (fa / ha)
+        if not 0.5 < r < 2:
+            t["harga_maks"], t["fdv_maks"], t["maks_dibersihkan"] = ha, fa, 2
+    if ha and fa:
+        t.setdefault("sup_ds", [fa / ha])
+    hd, h0 = t.get("harga0_ds"), t.get("harga0")
+    if hd and ha and fa and t.get("fdv0") and not t.get("fdv0_ds"):
+        # harga0_ds tidak dapat dicek langsung (fdv-nya tidak disimpan): bila sangat jauh dari GT, pakai GT
+        if h0 and not 0.2 < hd / h0 < 5:
+            t["harga0_ds_lama"], t["harga0_ds"] = hd, h0
+
+
+def fdv_awal_aneh(fdv, umur_menit):
+    return (fdv or 0) > WAJAR["fdv_awal_maks_usd"] and umur_menit < WAJAR["fdv_awal_umur_menit"]
 
 
 def bersihkan(t):
@@ -192,6 +248,10 @@ CHECK = (("h1", 3600), ("h6", 6 * 3600), ("h24", 86400), ("d3", 3 * 86400), ("d7
 def perbarui_token(t, s):
     if not t.get("harga0_ds") and s.get("harga"):
         t["harga0_ds"], t["quote"] = s["harga"], s.get("quote")
+    if not t.get("fdv0_ds") and s.get("fdv"):
+        t["fdv0_ds"] = s["fdv"]
+    if s.get("fdv") and s.get("harga"):
+        t["sup_ds"] = ((t.get("sup_ds") or []) + [s["fdv"] / s["harga"]])[-9:]
     t["harga_akhir"], t["fdv_akhir"], t["liq_akhir"], t["t_akhir"] = s["harga"], s["fdv"], s["likuiditas"], NOW
     t["n_snap"] = t.get("n_snap", 0) + 1
     if s["harga"] and (t.get("harga_maks") or 0) < s["harga"]:
@@ -299,6 +359,13 @@ def main():
     jurnal = load("paper_jurnal.json.gz", {"pernah": [], "log": []})
     for t in reg.values():
         bersihkan(t)
+        bersihkan_v2(t)
+    aneh = [m for m, t in reg.items() if fdv_awal_aneh(t.get("fdv0"), t.get("umur0_menit") or 1e9)]
+    if aneh:
+        ekspor(reg, trades, aneh, alasan="dibuang_fdv_awal")
+        for m in aneh:
+            reg.pop(m, None)
+            trades.pop(m, None)
     baru = temukan()
     n_baru = n_trade = 0
     rt = CFG["rekam_trade"]
@@ -306,6 +373,9 @@ def main():
         umur_menit = (NOW - d["dibuat"]) / 60 if d["dibuat"] else 1e9
         if m not in reg:
             if (d["fdv"] or 0) < CFG["temukan"]["min_fdv_lacak"] or umur_menit > CFG["temukan"]["maks_umur_hari"] * 1440:
+                continue
+            if fdv_awal_aneh(d["fdv"], umur_menit):
+                STAT["fdv_awal_dibuang"] = STAT.get("fdv_awal_dibuang", 0) + 1
                 continue
             reg[m] = {k: d[k] for k in ("pool", "nama", "dex", "dibuat", "sumber")}
             reg[m].update({"t0": NOW, "umur0_menit": round(umur_menit, 1), "harga0": d["harga"], "fdv0": d["fdv"],
@@ -376,13 +446,51 @@ def main():
     save("trades.json.gz", trades)
     save("paper_posisi.json.gz", posisi)
     save("paper_jurnal.json.gz", jurnal)
+    ekspor_aktif(reg, trades, posisi, jurnal)
     tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, len(perlu), len(snap))
+
+
+def ekspor_aktif(reg, trades, posisi, jurnal):
+    """Salinan publik token yang masih dilacak + trade awalnya + jurnal paper F0 (untuk MC2/MC3), tiap 12 jam.
+    Data on-chain publik saja (alamat wallet pembeli adalah data publik blockchain); tidak ada kunci/data pribadi."""
+    meta = load("meta.json.gz", {})
+    if not os.environ.get("MC1_EKSPOR_AKTIF") and NOW - meta.get("ekspor_aktif", 0) < 12 * 3600:
+        return
+    meta["ekspor_aktif"] = NOW
+    save("meta.json.gz", meta)
+    DATA.mkdir(parents=True, exist_ok=True)
+    HASIL.mkdir(parents=True, exist_ok=True)
+    teks = ",".join(KOLOM) + "\n" + "".join(
+        ",".join(str(v).replace(",", " ") for v in baris_token(t, m, "aktif")) + "\n" for m, t in reg.items())
+    (DATA / "aktif.csv.gz").write_bytes(gzip.compress(teks.encode(), mtime=0))
+    rows = [[m] + r for m, tr in trades.items() for r in tr]
+    teks = "mint,ts,wallet,jenis,usd,harga,tx\n" + "".join(",".join("" if v is None else str(v) for v in r) + "\n" for r in rows)
+    (DATA / "trades-aktif.csv.gz").write_bytes(gzip.compress(teks.encode(), mtime=0))
+    kol = ["mint", "nama", "t_masuk", "harga_masuk", "usd", "sisa", "puncak", "tp1", "tp2", "terima_usd", "fdv_masuk", "liq_masuk"]
+    teks = ",".join(kol) + "\n" + "".join(
+        ",".join(str(dict(p, mint=m).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in posisi.items())
+    (HASIL / "paper-f0-posisi.csv").write_text(teks)
+    teks = "waktu,mint,nama,aksi,harga,usd\n" + "".join(",".join(str(v).replace(",", " ") for v in r) + "\n" for r in jurnal["log"])
+    (HASIL / "paper-f0-log.csv").write_text(teks)
 
 
 KOLOM = ["mint", "nama", "dex", "sumber", "dibuat", "t0", "umur0_menit", "harga0", "fdv0", "liq0", "vol24_0", "beli1j_0",
          "jual1j_0", "pembeli1j_0", "f0_0", "harga_maks", "t_maks", "fdv_maks", "liq_maks", "p_h1", "p_h6", "p_h24", "p_d3",
          "p_d7", "harga_akhir", "fdv_akhir", "liq_akhir", "t_akhir", "n_snap", "mati", "trade_direkam", "kelipatan_maks", "alasan",
-         "harga0_ds", "kelipatan_ds", "quote", "snap_aneh", "maks_dibersihkan"]
+         "harga0_ds", "kelipatan_ds", "quote", "snap_aneh", "maks_dibersihkan",
+         "fdv0_ds", "kelipatan_fdv", "label_cocok", "snap_tak_cocok"]
+
+
+def baris_token(t, m, alasan):
+    t = dict(t, mint=m, alasan=alasan)
+    if t.get("harga0") and t.get("harga_maks"):
+        t["kelipatan_maks"] = round(t["harga_maks"] / t["harga0"], 3)
+    if t.get("harga0_ds") and t.get("harga_maks"):
+        t["kelipatan_ds"] = round(t["harga_maks"] / t["harga0_ds"], 3)
+    kf, kh, cocok = label(t)
+    t["kelipatan_fdv"] = round(kf, 3) if kf else ""
+    t["label_cocok"] = int(cocok)
+    return ["" if t.get(k) is None else t.get(k) for k in KOLOM]
 
 
 def ekspor(reg, trades, mints, alasan="final"):
@@ -405,12 +513,7 @@ def ekspor(reg, trades, mints, alasan="final"):
         if baru:
             w.writerow(KOLOM)
         for m in mints:
-            t = dict(reg[m], mint=m, alasan=alasan)
-            if t.get("harga0") and t.get("harga_maks"):
-                t["kelipatan_maks"] = round(t["harga_maks"] / t["harga0"], 3)
-            if t.get("harga0_ds") and t.get("harga_maks"):
-                t["kelipatan_ds"] = round(t["harga_maks"] / t["harga0_ds"], 3)
-            w.writerow([t.get(k, "") for k in KOLOM])
+            w.writerow(baris_token(reg[m], m, alasan))
     rows = [[m] + r for m in mints for r in trades.get(m, [])]
     if rows:
         q = DATA / "trades" / f"{hari}.csv.gz"
@@ -422,15 +525,15 @@ def ekspor(reg, trades, mints, alasan="final"):
 
 def tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, n_perlu, n_snap):
     HASIL.mkdir(parents=True, exist_ok=True)
-    top = sorted(((t["harga_maks"] / (t.get("harga0_ds") or t["harga0"]), m, t) for m, t in reg.items()
-                  if t.get("harga0") and t.get("harga_maks")), reverse=True)[:15]
+    top = sorted(((label(t)[0], m, t) for m, t in reg.items() if label(t)[0] and label(t)[2]), reverse=True)[:15]
     rp = ringkas_paper(posisi, jurnal)
     md = [f"# MC1 status perekam memecoin ({iso(NOW)})\n",
           f"- Token dilacak: **{len(reg)}** (baru run ini: {n_baru}); trade awal tersimpan: {len(trades)} token (run ini {n_trade})",
           f"- Snapshot run ini: {n_snap}/{n_perlu}; panggilan GT {STAT['panggilan_gt']}, Dexscreener {STAT['panggilan_ds']}, gagal {STAT['gagal']}",
           f"- Token dengan kelipatan ≥10× sejak pertama terlihat: {sum(1 for x in top if x[0] >= 10)} (dari 15 teratas)\n",
           f"- Snapshot ditolak saringan kewajaran run ini: {STAT.get('snap_aneh', 0)}; token dengan harga maks dibersihkan: {sum(1 for t in reg.values() if t.get('maks_dibersihkan'))}",
-          "## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)\n",
+          f"- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): {sum(1 for t in reg.values() if label(t)[0] and not label(t)[2])}; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: {STAT.get('fdv_awal_dibuang', 0)}",
+          "## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)\n",
           "| Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |", "|---|---|---|---|---|---|"]
     for k, m, t in top:
         md.append(f"| {t.get('nama')} `{m[:6]}…` | {t.get('dex')} | {t.get('umur0_menit')} | ${(t.get('fdv0') or 0):,.0f} | ${(t.get('fdv_maks') or 0):,.0f} | {k:,.1f}× |")
