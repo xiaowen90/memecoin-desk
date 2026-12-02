@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-02T10:10:22Z)
+# MC1 status perekam memecoin (2026-12-02T12:23:35Z)
 
-- Token dilacak: **416** (baru run ini: 2); trade awal tersimpan: 220 token (run ini 0)
-- Snapshot run ini: 359/389; panggilan GT 13, Dexscreener 13, gagal 0
+- Token dilacak: **382** (baru run ini: 3); trade awal tersimpan: 203 token (run ini 1)
+- Snapshot run ini: 268/331; panggilan GT 14, Dexscreener 12, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 24; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 17; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 61 (selesai 59, terbuka 2, selesai untung 9)
-- Modal terpakai Rp12,200,000; uang sudah kembali Rp7,637,856 (posisi terbuka belum dihitung); kas tersisa Rp437,856 dari modal Rp5,000,000
+- Posisi: 61 (selesai 60, terbuka 1, selesai untung 9)
+- Modal terpakai Rp12,200,000; uang sudah kembali Rp7,639,582 (posisi terbuka belum dihitung); kas tersisa Rp439,582 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T07:31:07Z | LMSM / SOL `8i7J5P…` | STOP | 5.223e-05 | 5.26 |
 | 2026-12-01T07:31:07Z | MUGFOLD / SOL `DKR9X6…` | BELI | 0.0001064 | 12.12 |
 | 2026-12-01T10:20:02Z | MUGFOLD / SOL `DKR9X6…` | STOP | 5.789e-05 | 6.21 |
 | 2026-12-01T10:20:02Z | GATEBREAKE / SOL `CiPW8u…` | BELI | 0.0001848 | 12.12 |
@@ -57,3 +56,4 @@
 | 2026-12-02T05:00:59Z | BAG / SOL `4g7EmE…` | STOP | 5.483e-05 | 8.19 |
 | 2026-12-02T05:00:59Z | BUFFETTCOIN / SOL `4bv1Vy…` | STOP | 3.355e-05 | 6.72 |
 | 2026-12-02T10:10:22Z | LAURA / SOL `7fpujB…` | BELI | 0.0002203 | 12.12 |
+| 2026-12-02T12:23:35Z | LAURA / SOL `7fpujB…` | STOP | 2.019e-06 | 0.1 |
