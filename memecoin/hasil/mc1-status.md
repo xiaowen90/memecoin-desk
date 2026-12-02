@@ -1,42 +1,41 @@
-# MC1 status perekam memecoin (2026-12-02T20:45:48Z)
+# MC1 status perekam memecoin (2026-12-02T21:00:48Z)
 
-- Token dilacak: **292** (baru run ini: 15); trade awal tersimpan: 158 token (run ini 12)
-- Snapshot run ini: 45/45; panggilan GT 25, Dexscreener 6, gagal 0
-- Pool GT run ini: 172; dilewati: sudah dilacak 29, FDV < $5,000 106 (median $100), umur > 45 hari 22; FDV kosong di GT 119 (diisi Dexscreener 81)
+- Token dilacak: **287** (baru run ini: 14); trade awal tersimpan: 154 token (run ini 11)
+- Snapshot run ini: 184/217; panggilan GT 24, Dexscreener 13, gagal 0
+- Pool GT run ini: 172; dilewati: sudah dilacak 28, FDV < $5,000 109 (median $263), umur > 45 hari 21; FDV kosong di GT 121 (diisi Dexscreener 88)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 2 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 2; token dengan harga maks dibersihkan: 0
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 46; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 10; token dengan harga maks dibersihkan: 0
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 70; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
 | WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 29.2× |
-| STEADY / SOL `AvvXpC…` | raydium | 836.0 | $66,591 | $778,262 | 11.7× |
+| WLFI / SOL `HmGQsY…` | meteora-dlmm-pro | 3.0 | $123,971 | $317,813 | 15.6× |
 | Peepleware / WBTC `9zb9J8…` | pump-fun | 2.8 | $8,840 | $80,899 | 9.2× |
 | NPC / SOL `F1oKTH…` | pump-fun | 6.8 | $10,595 | $90,753 | 8.6× |
+| STEADY / SOL `AvvXpC…` | raydium | 836.0 | $66,591 | $778,262 | 7.0× |
 | XRP1000 / SOL `BeE2fe…` | pumpswap | 1.1 | $35,080 | $239,889 | 6.8× |
+| MWG / SOL `2317Z3…` | pump-fun | 3.4 | $7,063 | $13,438 | 6.7× |
 | simDOGE / SOL `CzZHeK…` | fluxbeam | 3.6 | $176,818 | $916,545 | 5.2× |
 | SIDOOR / SOL `zcRvzm…` | meteora-damm-v2 | 6169.1 | $196,442 | $986,388 | 5.0× |
+| ishoespeed / SOL `9zAjmY…` | pumpswap | 1.5 | $32,104 | $162,887 | 4.9× |
 | offer / SOL `B4RqTT…` | pumpswap | 1.7 | $27,701 | $125,008 | 4.5× |
 | Fortnite2 / SOL `Ht6NzH…` | pumpswap | 346.6 | $206,786 | $895,663 | 4.3× |
 | MoonBoy / SPCX `GXjSWD…` | pumpswap | 337.5 | $323,137 | $1,302,852 | 4.0× |
 | Snowball / SOL `9TKbd3…` | pumpswap | 1539.7 | $228,296 | $826,029 | 3.6× |
 | Bully / SOL `MkjKUZ…` | pumpswap | 716.9 | $101,025 | $349,390 | 3.5× |
-| PUMPCHAN / SOL `Fo2HAw…` | pumpswap | 770.4 | $8,192,779 | $27,440,509 | 3.3× |
-| ishoespeed / SOL `9zAjmY…` | pumpswap | 1.5 | $32,104 | $101,466 | 3.0× |
-| fuck / SOL `4tE4fQ…` | pumpswap | 694.4 | $135,812 | $403,083 | 3.0× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
 - Posisi: 65 (selesai 60, terbuka 5, selesai untung 9)
-- Modal terpakai Rp13,000,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp97,262 dari modal Rp5,000,000
+- Modal terpakai Rp13,000,000; uang sudah kembali Rp8,328,998 (posisi terbuka belum dihitung); kas tersisa Rp328,998 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 2 (selesai 0, untung 0), modal Rp400,000, kembali Rp0; ACAK pita FDV/umur sama: posisi 2 (selesai 0, untung 0), modal Rp400,000, kembali Rp0
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 3 (selesai 0, untung 0), modal Rp600,000, kembali Rp231,736; ACAK pita FDV/umur sama: posisi 3 (selesai 1, untung 0), modal Rp600,000, kembali Rp420,085
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T14:52:53Z | KRUSTY / SOL `6dsryD…` | STOP | 3.378e-05 | 6.03 |
 | 2026-12-01T16:51:48Z | FOLD / SOL `E25hS1…` | STOP | 6.54e-05 | 7.23 |
 | 2026-12-01T16:51:48Z | PEGE / SOL `3SGauS…` | BELI | 0.0003599 | 12.12 |
 | 2026-12-01T18:52:35Z | PEGE / SOL `3SGauS…` | STOP | 1.786e-06 | 0.06 |
@@ -61,3 +60,4 @@
 | 2026-12-02T18:58:44Z | WEIRDCORE / SOL `5Bca3o…` | TP1 | 0.0004193 | 13.41 |
 | 2026-12-02T20:30:48Z | ishoespeed / SOL `9zAjmY…` | BELI | 6.616e-05 | 12.12 |
 | 2026-12-02T20:45:48Z | MrBeast / SOL `E6v1gX…` | BELI | 5.515e-05 | 12.12 |
+| 2026-12-02T21:00:48Z | ishoespeed / SOL `9zAjmY…` | TP1 | 0.0001628 | 14.04 |
