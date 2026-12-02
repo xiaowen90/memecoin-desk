@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-01T22:43:25Z)
+# MC1 status perekam memecoin (2026-12-02T00:22:29Z)
 
-- Token dilacak: **519** (baru run ini: 16); trade awal tersimpan: 282 token (run ini 12)
-- Snapshot run ini: 391/465; panggilan GT 25, Dexscreener 16, gagal 0
+- Token dilacak: **525** (baru run ini: 27); trade awal tersimpan: 287 token (run ini 16)
+- Snapshot run ini: 476/528; panggilan GT 29, Dexscreener 18, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 34; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 37; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -23,19 +23,15 @@
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
 | P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
-| Grok AI / SOL `72VRCN…` | pump-fun | 3.0 | $6,026 | $63,946 | 47.1× |
+| konnichiwa / SOL `HdRPR3…` | meteora-dlmm-pro | 3.8 | $88,089 | $82,748 | 36.3× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 59 (selesai 54, terbuka 5, selesai untung 9)
-- Modal terpakai Rp11,800,000; uang sudah kembali Rp7,097,111 (posisi terbuka belum dihitung); kas tersisa Rp297,111 dari modal Rp5,000,000
+- Posisi: 60 (selesai 57, terbuka 3, selesai untung 9)
+- Modal terpakai Rp12,000,000; uang sudah kembali Rp7,391,825 (posisi terbuka belum dihitung); kas tersisa Rp391,825 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-11-30T21:26:45Z | INFINITE / SOL `EXpmFF…` | STOP | 2.986e-09 | 0.0 |
-| 2026-11-30T22:39:26Z | STEADY / SOL `AvvXpC…` | TRAIL | 0.0003649 | 10.84 |
-| 2026-11-30T23:40:13Z | 🟢 / SOL `G4wWqs…` | BELI | 0.0001325 | 12.12 |
-| 2026-11-30T23:40:13Z | geeg / SOL `FFGYqq…` | BELI | 6.846e-05 | 12.12 |
 | 2026-12-01T00:44:20Z | 🟢 / SOL `G4wWqs…` | STOP | 6.109e-05 | 5.26 |
 | 2026-12-01T05:02:34Z | LMSM / SOL `8i7J5P…` | BELI | 0.0001133 | 12.12 |
 | 2026-12-01T07:31:07Z | FOLD / SOL `E25hS1…` | BELI | 0.0001033 | 12.12 |
@@ -57,3 +53,7 @@
 | 2026-12-01T22:43:25Z | DELIA / SOL `3gZmTY…` | TRAIL | 0.0001196 | 8.5 |
 | 2026-12-01T22:43:25Z | AI / SOL `ckwRoL…` | BELI | 8.062e-05 | 12.12 |
 | 2026-12-01T22:43:25Z | WEIRDCORE / SOL `5Bca3o…` | BELI | 0.0001785 | 12.12 |
+| 2026-12-02T00:22:29Z | INFINITE / SOL `daKZvB…` | STOP | 0.0002863 | 8.18 |
+| 2026-12-02T00:22:29Z | geeg / SOL `FFGYqq…` | STOP | 2.47e-05 | 4.12 |
+| 2026-12-02T00:22:29Z | AI / SOL `ckwRoL…` | STOP | 3.927e-05 | 5.56 |
+| 2026-12-02T00:22:29Z | BUFFETTCOIN / SOL `4bv1Vy…` | BELI | 5.702e-05 | 12.12 |
