@@ -1,29 +1,30 @@
-# MC1 status perekam memecoin (2026-12-02T18:58:44Z)
+# MC1 status perekam memecoin (2026-12-02T19:48:07Z)
 
-- Token dilacak: **254** (baru run ini: 1); trade awal tersimpan: 125 token (run ini 0)
-- Snapshot run ini: 211/262; panggilan GT 13, Dexscreener 9, gagal 0
-- Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
+- Token dilacak: **251** (baru run ini: 1); trade awal tersimpan: 122 token (run ini 0)
+- Snapshot run ini: 4/4; panggilan GT 13, Dexscreener 1, gagal 0
+- Token dengan kelipatan ≥10× sejak pertama terlihat: 2 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 12; token dengan harga maks dibersihkan: 0
-## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
+- Snapshot ditolak saringan kewajaran run ini: 0; token dengan harga maks dibersihkan: 0
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 7; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
-| ATX / SOL `Ya9PEJ…` | pumpswap | 0.9 | $3,290,717,552 | $3,361,122,557 | 1,263,632.9× |
-| KAI / SOL `G2ZDG8…` | pumpswap | 259.9 | $2,806,746 | $2,955,625 | 1,743.4× |
-| SIS / SOL `ZeWQZa…` | pumpswap | 707.2 | $3,099,933 | $3,155,316 | 1,595.0× |
-| Hoppy / SOL `CFX1gH…` | pumpswap | 143.1 | $1,163,574 | $1,293,347 | 897.3× |
-| Memeball / SOL `9G9Ssh…` | pumpswap | 271.3 | $819,973 | $2,015,118 | 858.9× |
-| BITCOINU / SOL `ATbAsd…` | pumpswap | 553.4 | $1,126,984 | $1,261,785 | 691.1× |
-| MemeGuys / SOL `5psLpC…` | pumpswap | 283.6 | $755,111 | $766,980 | 477.2× |
-| NORFEATH / SOL `3gmFG4…` | pumpswap | 1035.9 | $410,448 | $434,527 | 238.0× |
-| Fireball / SOL `B9wbjD…` | pumpswap | 1783.1 | $241,954 | $224,728 | 120.0× |
-| MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
-| WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 99.2× |
-| PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
-| BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
-| P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
-| konnichiwa / SOL `HdRPR3…` | meteora-dlmm-pro | 3.8 | $88,089 | $82,748 | 36.3× |
+| WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 29.2× |
+| STEADY / SOL `AvvXpC…` | raydium | 836.0 | $66,591 | $778,262 | 11.7× |
+| Warren / SOL `9SaxcJ…` | fluxbeam | 2.4 | $93,144 | $906,646 | 9.7× |
+| Peepleware / WBTC `9zb9J8…` | pump-fun | 2.8 | $8,840 | $80,899 | 9.2× |
+| NPC / SOL `F1oKTH…` | pump-fun | 6.8 | $10,595 | $90,753 | 8.6× |
+| XRP1000 / SOL `BeE2fe…` | pumpswap | 1.1 | $35,080 | $239,889 | 6.8× |
+| DELIA / SOL `3gZmTY…` | pumpswap | 1092.0 | $35,069 | $201,838 | 5.8× |
+| SORRY / SOL `GRXyJs…` | meteora-damm-v2 | 2.8 | $50,205 | $263,735 | 5.3× |
+| simDOGE / SOL `CzZHeK…` | fluxbeam | 3.6 | $176,818 | $916,545 | 5.2× |
+| SIDOOR / SOL `zcRvzm…` | meteora-damm-v2 | 6169.1 | $196,442 | $986,388 | 5.0× |
+| FOLD / SOL `E25hS1…` | pumpswap | 1.5 | $29,525 | $139,081 | 4.7× |
+| offer / SOL `B4RqTT…` | pumpswap | 1.7 | $27,701 | $125,008 | 4.5× |
+| Fortnite2 / SOL `Ht6NzH…` | pumpswap | 346.6 | $206,786 | $895,663 | 4.3× |
+| MoonBoy / SPCX `GXjSWD…` | pumpswap | 337.5 | $323,137 | $1,302,852 | 4.0× |
+| Snowball / SOL `9TKbd3…` | pumpswap | 1539.7 | $228,296 | $826,029 | 3.6× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 

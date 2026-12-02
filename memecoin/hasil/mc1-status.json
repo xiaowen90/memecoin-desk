@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-02T18:58:44Z",
- "dilacak": 254,
- "trade_token": 125,
+ "waktu": "2026-12-02T19:48:07Z",
+ "dilacak": 251,
+ "trade_token": 122,
  "paper": {
   "posisi_total": 63,
   "selesai": 60,
@@ -13,8 +13,7 @@
  },
  "stat": {
   "panggilan_gt": 13,
-  "panggilan_ds": 9,
-  "gagal": 0,
-  "snap_aneh": 12
+  "panggilan_ds": 1,
+  "gagal": 0
  }
 }
