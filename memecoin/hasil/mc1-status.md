@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-02T14:52:08Z)
+# MC1 status perekam memecoin (2026-12-02T16:59:07Z)
 
-- Token dilacak: **350** (baru run ini: 0); trade awal tersimpan: 179 token (run ini 0)
-- Snapshot run ini: 275/352; panggilan GT 13, Dexscreener 12, gagal 0
+- Token dilacak: **299** (baru run ini: 2); trade awal tersimpan: 153 token (run ini 1)
+- Snapshot run ini: 196/260; panggilan GT 14, Dexscreener 9, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 16; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 12; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -27,13 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 62 (selesai 60, terbuka 2, selesai untung 9)
-- Modal terpakai Rp12,400,000; uang sudah kembali Rp7,639,582 (posisi terbuka belum dihitung); kas tersisa Rp239,582 dari modal Rp5,000,000
+- Posisi: 63 (selesai 60, terbuka 3, selesai untung 9)
+- Modal terpakai Rp12,600,000; uang sudah kembali Rp7,876,044 (posisi terbuka belum dihitung); kas tersisa Rp276,044 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T10:20:02Z | MUGFOLD / SOL `DKR9X6…` | STOP | 5.789e-05 | 6.21 |
-| 2026-12-01T10:20:02Z | GATEBREAKE / SOL `CiPW8u…` | BELI | 0.0001848 | 12.12 |
 | 2026-12-01T10:20:02Z | KRUSTY / SOL `6dsryD…` | BELI | 6.393e-05 | 12.12 |
 | 2026-12-01T12:43:40Z | GATEBREAKE / SOL `CiPW8u…` | STOP | 2.378e-06 | 0.15 |
 | 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
@@ -57,3 +55,5 @@
 | 2026-12-02T10:10:22Z | LAURA / SOL `7fpujB…` | BELI | 0.0002203 | 12.12 |
 | 2026-12-02T12:23:35Z | LAURA / SOL `7fpujB…` | STOP | 2.019e-06 | 0.1 |
 | 2026-12-02T14:52:08Z | Warren / BRK.Bx `F48FcV…` | BELI | 0.02114 | 12.12 |
+| 2026-12-02T16:59:07Z | Warren / BRK.Bx `F48FcV…` | TP1 | 0.05308 | 14.33 |
+| 2026-12-02T16:59:07Z | Jellykit / SOL `As3rxG…` | BELI | 0.0004955 | 12.12 |
