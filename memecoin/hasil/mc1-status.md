@@ -1,7 +1,7 @@
-# MC1 status perekam memecoin (2026-12-02T07:33:25Z)
+# MC1 status perekam memecoin (2026-12-02T10:10:22Z)
 
-- Token dilacak: **417** (baru run ini: 2); trade awal tersimpan: 223 token (run ini 1)
-- Snapshot run ini: 318/384; panggilan GT 14, Dexscreener 13, gagal 0
+- Token dilacak: **416** (baru run ini: 2); trade awal tersimpan: 220 token (run ini 0)
+- Snapshot run ini: 359/389; panggilan GT 13, Dexscreener 13, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
 - Snapshot ditolak saringan kewajaran run ini: 24; token dengan harga maks dibersihkan: 0
@@ -27,12 +27,11 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 60 (selesai 59, terbuka 1, selesai untung 9)
-- Modal terpakai Rp12,000,000; uang sudah kembali Rp7,637,856 (posisi terbuka belum dihitung); kas tersisa Rp637,856 dari modal Rp5,000,000
+- Posisi: 61 (selesai 59, terbuka 2, selesai untung 9)
+- Modal terpakai Rp12,200,000; uang sudah kembali Rp7,637,856 (posisi terbuka belum dihitung); kas tersisa Rp437,856 dari modal Rp5,000,000
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T07:31:07Z | FOLD / SOL `E25hS1…` | BELI | 0.0001033 | 12.12 |
 | 2026-12-01T07:31:07Z | LMSM / SOL `8i7J5P…` | STOP | 5.223e-05 | 5.26 |
 | 2026-12-01T07:31:07Z | MUGFOLD / SOL `DKR9X6…` | BELI | 0.0001064 | 12.12 |
 | 2026-12-01T10:20:02Z | MUGFOLD / SOL `DKR9X6…` | STOP | 5.789e-05 | 6.21 |
@@ -57,3 +56,4 @@
 | 2026-12-02T00:22:29Z | BUFFETTCOIN / SOL `4bv1Vy…` | BELI | 5.702e-05 | 12.12 |
 | 2026-12-02T05:00:59Z | BAG / SOL `4g7EmE…` | STOP | 5.483e-05 | 8.19 |
 | 2026-12-02T05:00:59Z | BUFFETTCOIN / SOL `4bv1Vy…` | STOP | 3.355e-05 | 6.72 |
+| 2026-12-02T10:10:22Z | LAURA / SOL `7fpujB…` | BELI | 0.0002203 | 12.12 |
