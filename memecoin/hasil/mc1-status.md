@@ -1,8 +1,8 @@
-# MC1 status perekam memecoin (2026-12-02T20:30:48Z)
+# MC1 status perekam memecoin (2026-12-02T20:45:48Z)
 
-- Token dilacak: **277** (baru run ini: 4); trade awal tersimpan: 146 token (run ini 4)
-- Snapshot run ini: 30/30; panggilan GT 12, Dexscreener 3, gagal 1
-- Pool GT run ini: 95; dilewati: sudah dilacak 28, FDV < $5,000 41 (median $2,032), umur > 45 hari 22; FDV kosong di GT 44 (diisi Dexscreener 38)
+- Token dilacak: **292** (baru run ini: 15); trade awal tersimpan: 158 token (run ini 12)
+- Snapshot run ini: 45/45; panggilan GT 25, Dexscreener 6, gagal 0
+- Pool GT run ini: 172; dilewati: sudah dilacak 29, FDV < $5,000 106 (median $100), umur > 45 hari 22; FDV kosong di GT 119 (diisi Dexscreener 81)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 2 (dari 15 teratas)
 
 - Snapshot ditolak saringan kewajaran run ini: 2; token dengan harga maks dibersihkan: 0
@@ -24,19 +24,18 @@
 | Snowball / SOL `9TKbd3…` | pumpswap | 1539.7 | $228,296 | $826,029 | 3.6× |
 | Bully / SOL `MkjKUZ…` | pumpswap | 716.9 | $101,025 | $349,390 | 3.5× |
 | PUMPCHAN / SOL `Fo2HAw…` | pumpswap | 770.4 | $8,192,779 | $27,440,509 | 3.3× |
+| ishoespeed / SOL `9zAjmY…` | pumpswap | 1.5 | $32,104 | $101,466 | 3.0× |
 | fuck / SOL `4tE4fQ…` | pumpswap | 694.4 | $135,812 | $403,083 | 3.0× |
-| FOLD / SOL `E25hS1…` | pumpswap | 1.5 | $29,525 | $139,081 | 2.7× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 64 (selesai 60, terbuka 4, selesai untung 9)
-- Modal terpakai Rp12,800,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp297,262 dari modal Rp5,000,000
+- Posisi: 65 (selesai 60, terbuka 5, selesai untung 9)
+- Modal terpakai Rp13,000,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp97,262 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 1 (selesai 0, untung 0), modal Rp200,000, kembali Rp0; ACAK pita FDV/umur sama: posisi 1 (selesai 0, untung 0), modal Rp200,000, kembali Rp0
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 2 (selesai 0, untung 0), modal Rp400,000, kembali Rp0; ACAK pita FDV/umur sama: posisi 2 (selesai 0, untung 0), modal Rp400,000, kembali Rp0
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
 | 2026-12-01T14:52:53Z | KRUSTY / SOL `6dsryD…` | STOP | 3.378e-05 | 6.03 |
 | 2026-12-01T16:51:48Z | FOLD / SOL `E25hS1…` | STOP | 6.54e-05 | 7.23 |
 | 2026-12-01T16:51:48Z | PEGE / SOL `3SGauS…` | BELI | 0.0003599 | 12.12 |
@@ -61,3 +60,4 @@
 | 2026-12-02T16:59:07Z | Jellykit / SOL `As3rxG…` | BELI | 0.0004955 | 12.12 |
 | 2026-12-02T18:58:44Z | WEIRDCORE / SOL `5Bca3o…` | TP1 | 0.0004193 | 13.41 |
 | 2026-12-02T20:30:48Z | ishoespeed / SOL `9zAjmY…` | BELI | 6.616e-05 | 12.12 |
+| 2026-12-02T20:45:48Z | MrBeast / SOL `E6v1gX…` | BELI | 5.515e-05 | 12.12 |
