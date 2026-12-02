@@ -1,10 +1,10 @@
-# MC1 status perekam memecoin (2026-12-02T00:22:29Z)
+# MC1 status perekam memecoin (2026-12-02T02:54:17Z)
 
-- Token dilacak: **525** (baru run ini: 27); trade awal tersimpan: 287 token (run ini 16)
-- Snapshot run ini: 476/528; panggilan GT 29, Dexscreener 18, gagal 0
+- Token dilacak: **494** (baru run ini: 2); trade awal tersimpan: 268 token (run ini 0)
+- Snapshot run ini: 384/444; panggilan GT 13, Dexscreener 15, gagal 0
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 37; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 34; token dengan harga maks dibersihkan: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan dari harga Dexscreener pertama bila ada)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -21,9 +21,9 @@
 | MoonJak / SOL `DRD5Go…` | pumpswap | 1.2 | $148,338 | $148,564 | 105.8× |
 | WINSTON / SOL `7Y2CVb…` | pumpswap | 402.2 | $17,871 | $521,814 | 99.2× |
 | PAIR / SOL `32rBxc…` | pumpswap | 220.2 | $435,773 | $453,806 | 76.5× |
+| https / SOL `C5eid8…` | pumpswap | 5.2 | $17,169 | $7,915 | 70.0× |
 | BAOBAO / SOL `FWAGA8…` | pumpswap | 0.7 | $57,135 | $69,581 | 52.7× |
 | P=NP / SOL `CzG2i9…` | pumpswap | 2.5 | $38,489 | $91,939 | 50.4× |
-| konnichiwa / SOL `HdRPR3…` | meteora-dlmm-pro | 3.8 | $88,089 | $82,748 | 36.3× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
