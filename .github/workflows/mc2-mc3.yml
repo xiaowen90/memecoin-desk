@@ -1,0 +1,35 @@
+name: MC2/MC3 studi pemenang + wallet + penilaian F0 (harian)
+
+on:
+  schedule:
+    - cron: "17 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mc2-mc3
+  cancel-in-progress: false
+
+jobs:
+  studi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Jalankan MC2/MC3
+        run: python3 memecoin/mc2_studi.py
+
+      - name: Simpan hasil ke repo
+        run: |
+          git config user.name "desk-bot"
+          git config user.email "desk-bot@users.noreply.github.com"
+          git add memecoin/hasil
+          git diff --cached --quiet || git commit -m "MC2/MC3 $(TZ=Asia/Jakarta date '+%Y-%m-%d')"
+          git pull --rebase origin main && git push
