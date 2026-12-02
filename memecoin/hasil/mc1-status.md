@@ -1,11 +1,11 @@
-# MC1 status perekam memecoin (2026-12-02T20:15:48Z)
+# MC1 status perekam memecoin (2026-12-02T20:30:48Z)
 
-- Token dilacak: **273** (baru run ini: 10); trade awal tersimpan: 142 token (run ini 9)
-- Snapshot run ini: 26/26; panggilan GT 22, Dexscreener 4, gagal 0
-- Pool GT run ini: 121; dilewati: sudah dilacak 28, FDV < $5,000 61 (median $2,030), umur > 45 hari 22; FDV kosong di GT 69 (diisi Dexscreener 69)
+- Token dilacak: **277** (baru run ini: 4); trade awal tersimpan: 146 token (run ini 4)
+- Snapshot run ini: 30/30; panggilan GT 12, Dexscreener 3, gagal 1
+- Pool GT run ini: 95; dilewati: sudah dilacak 28, FDV < $5,000 41 (median $2,032), umur > 45 hari 22; FDV kosong di GT 44 (diisi Dexscreener 38)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 2 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 1; token dengan harga maks dibersihkan: 0
+- Snapshot ditolak saringan kewajaran run ini: 2; token dengan harga maks dibersihkan: 0
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 46; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
@@ -29,14 +29,13 @@
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 63 (selesai 60, terbuka 3, selesai untung 9)
-- Modal terpakai Rp12,600,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp497,262 dari modal Rp5,000,000
+- Posisi: 64 (selesai 60, terbuka 4, selesai untung 9)
+- Modal terpakai Rp12,800,000; uang sudah kembali Rp8,097,262 (posisi terbuka belum dihitung); kas tersisa Rp297,262 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 0 (selesai 0, untung 0), modal Rp0, kembali Rp0; ACAK pita FDV/umur sama: posisi 0 (selesai 0, untung 0), modal Rp0, kembali Rp0
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 1 (selesai 0, untung 0), modal Rp200,000, kembali Rp0; ACAK pita FDV/umur sama: posisi 1 (selesai 0, untung 0), modal Rp200,000, kembali Rp0
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-01T12:43:40Z | GATEBREAKE / SOL `CiPW8u…` | STOP | 2.378e-06 | 0.15 |
 | 2026-12-01T12:43:40Z | DELIA / SOL `3gZmTY…` | BELI | 8.033e-05 | 12.12 |
 | 2026-12-01T14:52:53Z | KRUSTY / SOL `6dsryD…` | STOP | 3.378e-05 | 6.03 |
 | 2026-12-01T16:51:48Z | FOLD / SOL `E25hS1…` | STOP | 6.54e-05 | 7.23 |
@@ -61,3 +60,4 @@
 | 2026-12-02T16:59:07Z | Warren / BRK.Bx `F48FcV…` | TP1 | 0.05308 | 14.33 |
 | 2026-12-02T16:59:07Z | Jellykit / SOL `As3rxG…` | BELI | 0.0004955 | 12.12 |
 | 2026-12-02T18:58:44Z | WEIRDCORE / SOL `5Bca3o…` | TP1 | 0.0004193 | 13.41 |
+| 2026-12-02T20:30:48Z | ishoespeed / SOL `9zAjmY…` | BELI | 6.616e-05 | 12.12 |
