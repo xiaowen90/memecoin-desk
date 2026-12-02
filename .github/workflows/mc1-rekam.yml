@@ -1,9 +1,13 @@
-name: MC1 rekam memecoin + paper F0 (tiap 15 menit)
+name: MC1 rekam memecoin + paper F0 (tiap 15 menit, berulang di dalam satu run)
 
 on:
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
+    inputs:
+      ekspor_aktif:
+        description: "Paksa ekspor token aktif + jurnal paper (1 = ya)"
+        default: "0"
 
 permissions:
   contents: write
@@ -15,7 +19,7 @@ concurrency:
 jobs:
   rekam:
     runs-on: ubuntu-latest
-    timeout-minutes: 14
+    timeout-minutes: 130
     steps:
       - uses: actions/checkout@v4
 
@@ -30,8 +34,27 @@ jobs:
           key: mc1-state-${{ github.run_id }}
           restore-keys: mc1-state-
 
-      - name: Jalankan perekam
-        run: python3 memecoin/mc1_rekam.py
+      # Jadwal cron repo publik sering tertunda (±65–120 menit). Supaya snapshot tetap ±15 menit, satu run
+      # mengulang perekam tiap 15 menit selama ±110 menit dan menyimpan hasil ke repo di tiap putaran.
+      - name: Jalankan perekam (berulang tiap 15 menit, ±110 menit)
+        env:
+          MC1_EKSPOR_AKTIF: ${{ github.event.inputs.ekspor_aktif == '1' && '1' || '' }}
+        run: |
+          git config user.name "desk-bot"
+          git config user.email "desk-bot@users.noreply.github.com"
+          mulai=$(date +%s)
+          for i in 1 2 3 4 5 6 7 8; do
+            awal=$(date +%s)
+            python3 memecoin/mc1_rekam.py || echo "putaran $i gagal"
+            export MC1_EKSPOR_AKTIF=""
+            git add memecoin/data memecoin/hasil 2>/dev/null || true
+            git diff --cached --quiet || git commit -q -m "MC1 memecoin $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
+            git pull -q --rebase origin main && git push -q || echo "push gagal putaran $i"
+            sekarang=$(date +%s)
+            if [ $((sekarang - mulai)) -gt 6000 ]; then break; fi
+            tidur=$((900 - (sekarang - awal)))
+            if [ $tidur -gt 0 ]; then sleep $tidur; fi
+          done
 
       - name: Simpan state ke cache
         if: always()
@@ -39,11 +62,3 @@ jobs:
         with:
           path: memecoin/state
           key: mc1-state-${{ github.run_id }}
-
-      - name: Simpan hasil ke repo
-        run: |
-          git config user.name "desk-bot"
-          git config user.email "desk-bot@users.noreply.github.com"
-          git add memecoin/data memecoin/hasil/mc1-status.md memecoin/hasil/mc1-status.json 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "MC1 memecoin $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
-          git pull --rebase origin main && git push
