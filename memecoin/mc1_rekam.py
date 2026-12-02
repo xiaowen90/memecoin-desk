@@ -105,6 +105,24 @@ def temukan():
                 if d["mint"] and d["mint"] != "So11111111111111111111111111111111111111112":
                     d["sumber"] = jenis
                     pools.setdefault(d["mint"], d)
+    # Sejak ±2 Des 2026 GeckoTerminal sering mengirim fdv_usd kosong untuk pool baru -> isi dari Dexscreener
+    kosong = [m for m, d in pools.items() if not d.get("fdv")]
+    if kosong:
+        ds = snapshot(kosong)
+        for m in kosong:
+            s = ds.get(m)
+            if s and s.get("fdv"):
+                d = pools[m]
+                d["fdv"], d["fdv_dari_ds"] = s["fdv"], 1
+                if not d.get("harga"):
+                    d["harga"] = s.get("harga")
+                if not d.get("likuiditas"):
+                    d["likuiditas"] = s.get("likuiditas")
+                for k in ("vol_24j", "vol_1j", "beli_1j", "jual_1j"):
+                    if d.get(k) is None:
+                        d[k] = s.get(k)
+        STAT["fdv_kosong_gt"] = len(kosong)
+        STAT["fdv_diisi_ds"] = sum(1 for m in kosong if pools[m].get("fdv_dari_ds"))
     return pools
 
 
@@ -402,6 +420,8 @@ def main():
                 STAT["fdv_awal_dibuang"] = STAT.get("fdv_awal_dibuang", 0) + 1
                 continue
             reg[m] = {k: d[k] for k in ("pool", "nama", "dex", "dibuat", "sumber")}
+            if d.get("fdv_dari_ds"):
+                reg[m]["fdv0_dari_ds"] = 1
             reg[m].update({"t0": NOW, "umur0_menit": round(umur_menit, 1), "harga0": d["harga"], "fdv0": d["fdv"],
                            "liq0": d["likuiditas"], "vol24_0": d["vol_24j"], "beli1j_0": d["beli_1j"],
                            "jual1j_0": d["jual_1j"], "pembeli1j_0": d["pembeli_1j"], "f0_0": bool(lolos_f0(d, umur_menit))})
@@ -580,7 +600,7 @@ def tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, n_perlu, n_snap):
     md = [f"# MC1 status perekam memecoin ({iso(NOW)})\n",
           f"- Token dilacak: **{len(reg)}** (baru run ini: {n_baru}); trade awal tersimpan: {len(trades)} token (run ini {n_trade})",
           f"- Snapshot run ini: {n_snap}/{n_perlu}; panggilan GT {STAT['panggilan_gt']}, Dexscreener {STAT['panggilan_ds']}, gagal {STAT['gagal']}",
-          f"- Pool GT run ini: {STAT.get('gt_pool', 0)}; dilewati: sudah dilacak {STAT.get('lewat_sudah_dilacak', 0)}, FDV < ${CFG['temukan']['min_fdv_lacak']:,} {STAT.get('lewat_fdv_kecil', 0)} (median ${STAT.get('fdv_kecil_median', 0):,}), umur > {CFG['temukan']['maks_umur_hari']} hari {STAT.get('lewat_tua', 0)}",
+          f"- Pool GT run ini: {STAT.get('gt_pool', 0)}; dilewati: sudah dilacak {STAT.get('lewat_sudah_dilacak', 0)}, FDV < ${CFG['temukan']['min_fdv_lacak']:,} {STAT.get('lewat_fdv_kecil', 0)} (median ${STAT.get('fdv_kecil_median', 0):,}), umur > {CFG['temukan']['maks_umur_hari']} hari {STAT.get('lewat_tua', 0)}; FDV kosong di GT {STAT.get('fdv_kosong_gt', 0)} (diisi Dexscreener {STAT.get('fdv_diisi_ds', 0)})",
           f"- Token dengan kelipatan ≥10× sejak pertama terlihat: {sum(1 for x in top if x[0] >= 10)} (dari 15 teratas)\n",
           f"- Snapshot ditolak saringan kewajaran run ini: {STAT.get('snap_aneh', 0)}; token dengan harga maks dibersihkan: {sum(1 for t in reg.values() if t.get('maks_dibersihkan'))}",
           f"- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): {sum(1 for t in reg.values() if label(t)[0] and not label(t)[2])}; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: {STAT.get('fdv_awal_dibuang', 0)}",
