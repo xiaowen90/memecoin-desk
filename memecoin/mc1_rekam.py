@@ -274,7 +274,13 @@ def lolos_f0(d, umur_menit):
             and (d.get("beli_1j") or 0) >= fl["beli_1jam_min"])
 
 
-def paper(posisi, jurnal, mint, d, umur_menit, tok):
+def pita_acak(d, umur_menit):
+    """Pita ukuran/umur yang sama dengan filter F0 (tanpa syarat volume/beli/likuiditas) untuk buku pembanding acak (M6)."""
+    fl_ = CFG["paper_f0"]["filter"]
+    return bool(d.get("fdv") and fl_["fdv_min"] <= d["fdv"] <= fl_["fdv_maks"] and fl_["umur_menit_min"] <= umur_menit <= fl_["umur_menit_maks"])
+
+
+def paper(posisi, jurnal, mint, d, umur_menit, tok, paksa=False, tanpa_batas=False):
     P = CFG["paper_f0"]
     biaya = P["biaya_per_sisi"]
     usd = P["ukuran_idr"] / P["kurs_idr_per_usd"]
@@ -285,7 +291,9 @@ def paper(posisi, jurnal, mint, d, umur_menit, tok):
     if pos is None:
         terbuka = sum(1 for p in posisi.values() if p["sisa"] > 0)
         kas = jurnal.setdefault("kas_usd", P["modal_idr"] / P["kurs_idr_per_usd"])
-        if mint in jurnal["pernah"] or terbuka >= P["maks_posisi_terbuka"] or kas < usd or not lolos_f0(d, umur_menit):
+        if mint in jurnal["pernah"] or not (paksa or lolos_f0(d, umur_menit)):
+            return
+        if not tanpa_batas and (terbuka >= P["maks_posisi_terbuka"] or kas < usd):
             return
         jurnal["kas_usd"] = kas - usd
         jurnal["pernah"].append(mint)
@@ -357,6 +365,13 @@ def main():
     trades = load("trades.json.gz", {})
     posisi = load("paper_posisi.json.gz", {})
     jurnal = load("paper_jurnal.json.gz", {"pernah": [], "log": []})
+    # buku bayangan (M6, sejak 3 Des 2026), tanpa batas kas/posisi: "f0s" = semua sinyal F0; "acak" = tiap sinyal F0,
+    # beli juga 1 token acak dari pita ukuran/umur sama di snapshot yang sama; exit identik
+    posisi_s = load("f0s_posisi.json.gz", {})
+    jurnal_s = load("f0s_jurnal.json.gz", {"pernah": [], "log": []})
+    posisi_a = load("acak_posisi.json.gz", {})
+    jurnal_a = load("acak_jurnal.json.gz", {"pernah": [], "log": []})
+    calon_a = []
     for t in reg.values():
         bersihkan(t)
         bersihkan_v2(t)
@@ -369,10 +384,19 @@ def main():
     baru = temukan()
     n_baru = n_trade = 0
     rt = CFG["rekam_trade"]
+    fdv_kecil = []
     for m, d in baru.items():
         umur_menit = (NOW - d["dibuat"]) / 60 if d["dibuat"] else 1e9
+        STAT["gt_pool"] = STAT.get("gt_pool", 0) + 1
+        if m in reg:
+            STAT["lewat_sudah_dilacak"] = STAT.get("lewat_sudah_dilacak", 0) + 1
         if m not in reg:
-            if (d["fdv"] or 0) < CFG["temukan"]["min_fdv_lacak"] or umur_menit > CFG["temukan"]["maks_umur_hari"] * 1440:
+            if (d["fdv"] or 0) < CFG["temukan"]["min_fdv_lacak"]:
+                STAT["lewat_fdv_kecil"] = STAT.get("lewat_fdv_kecil", 0) + 1
+                fdv_kecil.append(d["fdv"] or 0)
+                continue
+            if umur_menit > CFG["temukan"]["maks_umur_hari"] * 1440:
+                STAT["lewat_tua"] = STAT.get("lewat_tua", 0) + 1
                 continue
             if fdv_awal_aneh(d["fdv"], umur_menit):
                 STAT["fdv_awal_dibuang"] = STAT.get("fdv_awal_dibuang", 0) + 1
@@ -390,6 +414,8 @@ def main():
                 trades[m] = tr
                 t["trade_direkam"] = len(tr)
                 n_trade += 1
+    if fdv_kecil:
+        STAT["fdv_kecil_median"] = round(sorted(fdv_kecil)[len(fdv_kecil) // 2])
     # snapshot token terlacak sesuai jadwal
     jad = CFG["jadwal_snapshot_menit"]
     perlu = []
@@ -417,10 +443,23 @@ def main():
         umur_menit = (NOW - (t.get("dibuat") or t["t0"])) / 60
         s["mati_total"] = t.get("mati", 0) >= 3
         paper(posisi, jurnal, m, s, umur_menit, t)
+        paper(posisi_s, jurnal_s, m, s, umur_menit, t, tanpa_batas=True)
+        if m in posisi_a:
+            paper(posisi_a, jurnal_a, m, s, umur_menit, t, paksa=True, tanpa_batas=True)
+        elif pita_acak(s, umur_menit) and m not in jurnal_a["pernah"]:
+            calon_a.append((m, s, umur_menit, t))
+    n_beli = sum(1 for r in jurnal_s["log"] if r[3] == "BELI" and r[0] == iso(NOW))
+    acak = __import__("random").Random(int(NOW))
+    for m, s, umur_menit, t in acak.sample(calon_a, min(n_beli, len(calon_a))):
+        paper(posisi_a, jurnal_a, m, s, umur_menit, t, paksa=True, tanpa_batas=True)
     # posisi terbuka yang tidak tersnapshot (token hilang) -> dianggap mati setelah 3x
     for m, p in posisi.items():
         if p["sisa"] > 0 and reg.get(m, {}).get("mati", 0) >= 3 and m not in snap:
             paper(posisi, jurnal, m, {"harga": reg[m].get("harga_akhir") or 0, "mati_total": True}, 0, reg[m])
+    for pos_, jur_ in ((posisi_s, jurnal_s), (posisi_a, jurnal_a)):
+        for m, p in pos_.items():
+            if p["sisa"] > 0 and reg.get(m, {}).get("mati", 0) >= 3 and m not in snap:
+                paper(pos_, jur_, m, {"harga": reg[m].get("harga_akhir") or 0, "mati_total": True}, 0, reg[m], paksa=True, tanpa_batas=True)
     # finalisasi & ekspor
     final = []
     for m, t in reg.items():
@@ -446,6 +485,12 @@ def main():
     save("trades.json.gz", trades)
     save("paper_posisi.json.gz", posisi)
     save("paper_jurnal.json.gz", jurnal)
+    save("f0s_posisi.json.gz", posisi_s)
+    save("f0s_jurnal.json.gz", jurnal_s)
+    save("acak_posisi.json.gz", posisi_a)
+    save("acak_jurnal.json.gz", jurnal_a)
+    STAT["f0s"] = ringkas_paper(posisi_s, jurnal_s)
+    STAT["acak"] = ringkas_paper(posisi_a, jurnal_a)
     ekspor_aktif(reg, trades, posisi, jurnal)
     tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, len(perlu), len(snap))
 
@@ -472,6 +517,11 @@ def ekspor_aktif(reg, trades, posisi, jurnal):
     (HASIL / "paper-f0-posisi.csv").write_text(teks)
     teks = "waktu,mint,nama,aksi,harga,usd\n" + "".join(",".join(str(v).replace(",", " ") for v in r) + "\n" for r in jurnal["log"])
     (HASIL / "paper-f0-log.csv").write_text(teks)
+    for nama in ("f0s", "acak"):
+        pos_ = load(f"{nama}_posisi.json.gz", {})
+        teks = ",".join(kol) + "\n" + "".join(
+            ",".join(str(dict(p, mint=m).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in pos_.items())
+        (HASIL / f"paper-{nama}-posisi.csv").write_text(teks)
 
 
 KOLOM = ["mint", "nama", "dex", "sumber", "dibuat", "t0", "umur0_menit", "harga0", "fdv0", "liq0", "vol24_0", "beli1j_0",
@@ -530,6 +580,7 @@ def tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, n_perlu, n_snap):
     md = [f"# MC1 status perekam memecoin ({iso(NOW)})\n",
           f"- Token dilacak: **{len(reg)}** (baru run ini: {n_baru}); trade awal tersimpan: {len(trades)} token (run ini {n_trade})",
           f"- Snapshot run ini: {n_snap}/{n_perlu}; panggilan GT {STAT['panggilan_gt']}, Dexscreener {STAT['panggilan_ds']}, gagal {STAT['gagal']}",
+          f"- Pool GT run ini: {STAT.get('gt_pool', 0)}; dilewati: sudah dilacak {STAT.get('lewat_sudah_dilacak', 0)}, FDV < ${CFG['temukan']['min_fdv_lacak']:,} {STAT.get('lewat_fdv_kecil', 0)} (median ${STAT.get('fdv_kecil_median', 0):,}), umur > {CFG['temukan']['maks_umur_hari']} hari {STAT.get('lewat_tua', 0)}",
           f"- Token dengan kelipatan ≥10× sejak pertama terlihat: {sum(1 for x in top if x[0] >= 10)} (dari 15 teratas)\n",
           f"- Snapshot ditolak saringan kewajaran run ini: {STAT.get('snap_aneh', 0)}; token dengan harga maks dibersihkan: {sum(1 for t in reg.values() if t.get('maks_dibersihkan'))}",
           f"- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): {sum(1 for t in reg.values() if label(t)[0] and not label(t)[2])}; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: {STAT.get('fdv_awal_dibuang', 0)}",
@@ -540,6 +591,9 @@ def tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, n_perlu, n_snap):
     md += ["\n## Paper F0 (virtual, aturan arsip #35, belum teruji)\n",
            f"- Posisi: {rp['posisi_total']} (selesai {rp['selesai']}, terbuka {rp['terbuka']}, selesai untung {rp['menang_selesai']})",
            f"- Modal terpakai Rp{rp['modal_terpakai_idr']:,}; uang sudah kembali Rp{rp['uang_kembali_idr']:,} (posisi terbuka belum dihitung); kas tersisa Rp{rp['kas_idr']:,} dari modal Rp{CFG['paper_f0']['modal_idr']:,}\n",
+           "- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): "
+           + "; ".join(f"{nm}: posisi {a['posisi_total']} (selesai {a['selesai']}, untung {a['menang_selesai']}), modal Rp{a['modal_terpakai_idr']:,}, kembali Rp{a['uang_kembali_idr']:,}"
+                       for nm, a in (("semua sinyal F0", STAT.get("f0s") or ringkas_paper({}, {})), ("ACAK pita FDV/umur sama", STAT.get("acak") or ringkas_paper({}, {})))) + "\n",
            "| Waktu (UTC) | Token | Aksi | Harga | USD |", "|---|---|---|---|---|"]
     for r in jurnal["log"][-25:]:
         md.append(f"| {r[0]} | {r[2]} `{r[1][:6]}…` | {r[3]} | {r[4]} | {r[5]} |")
