@@ -1,16 +1,17 @@
-# MC1 status perekam memecoin (2026-12-03T13:41:32Z)
+# MC1 status perekam memecoin (2026-12-03T13:56:32Z)
 
-- Token dilacak: **1541** (baru run ini: 25); trade awal tersimpan: 1090 token (run ini 17)
-- Snapshot run ini: 1180/1188; panggilan GT 30, Dexscreener 40, gagal 0
-- Pool GT run ini: 182; dilewati: sudah dilacak 33, FDV < $5,000 102 (median $1,825), umur > 45 hari 22; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **1566** (baru run ini: 25); trade awal tersimpan: 1106 token (run ini 16)
+- Snapshot run ini: 719/724; panggilan GT 29, Dexscreener 25, gagal 0
+- Pool GT run ini: 175; dilewati: sudah dilacak 33, FDV < $5,000 94 (median $1,834), umur > 45 hari 23; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 75; token dengan harga maks dibersihkan: 36
+- Snapshot ditolak saringan kewajaran run ini: 50; token dengan harga maks dibersihkan: 36
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 98; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
+| BEAST / SOL `GRSkxp…` | pumpswap | 2.4 | $92,492 | $21,056,640 | 225.8× |
 | TERMINUS / SOL `E4jdfL…` | pumpswap | 2.5 | $7,415 | $168,399 | 161.5× |
 | Jellykit / SOL `7qpEJD…` | pumpswap | 3.5 | $9,273 | $2,279 | 73.5× |
 | PQC / SOL `4ZKxbt…` | pump-fun | 5.2 | $5,025 | $189,766 | 72.7× |
@@ -19,24 +20,22 @@
 | PQC / SOL `Euaea4…` | pumpswap | 6.8 | $7,354 | $281,024 | 24.0× |
 | Gold / SOL `JAUD9u…` | pumpswap | 2.8 | $7,607 | $237,822 | 23.5× |
 | Buffett / SOL `EhF3iX…` | pumpswap | 2.4 | $6,987 | $176,758 | 23.5× |
-| Warren / SOL `E1vaFi…` | pumpswap | 4.4 | $5,938 | $187,049 | 22.2× |
+| Warren / SOL `E1vaFi…` | pumpswap | 4.4 | $5,938 | $188,363 | 22.4× |
 | CATE / SOL `AaEPUy…` | pumpswap | 4.7 | $6,947 | $168,183 | 20.2× |
 | Gold / SOL `6fzqYH…` | pumpswap | 4.7 | $7,745 | $182,169 | 19.9× |
 | Kibo / SOL `3Q7PH5…` | pumpswap | 8.3 | $6,212 | $127,435 | 19.3× |
 | AIDoom / SOL `BnKsR9…` | pump-fun | 2.3 | $5,517 | $6,382 | 18.5× |
-| BEAST / SOL `GRSkxp…` | pumpswap | 2.4 | $92,492 | $1,687,854 | 18.1× |
 | PQCCAT / SOL `AZkMzp…` | pumpswap | 2.0 | $11,797 | $249,355 | 18.1× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
-- Posisi: 71 (selesai 70, terbuka 1, selesai untung 12)
-- Modal terpakai Rp14,200,000; uang sudah kembali Rp9,201,005 (posisi terbuka belum dihitung); kas tersisa Rp1,005 dari modal Rp5,000,000
+- Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
+- Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 113 (selesai 97, untung 26), modal Rp22,600,000, kembali Rp18,808,077; ACAK pita FDV/umur sama: posisi 113 (selesai 106, untung 7), modal Rp22,600,000, kembali Rp18,797,202
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 119 (selesai 99, untung 27), modal Rp23,800,000, kembali Rp28,975,770; ACAK pita FDV/umur sama: posisi 119 (selesai 108, untung 7), modal Rp23,800,000, kembali Rp18,989,125
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
-| 2026-12-02T10:10:22Z | LAURA / SOL `7fpujB…` | BELI | 0.0002203 | 12.12 |
 | 2026-12-02T12:23:35Z | LAURA / SOL `7fpujB…` | STOP | 2.019e-06 | 0.1 |
 | 2026-12-02T14:52:08Z | Warren / BRK.Bx `F48FcV…` | BELI | 0.02114 | 12.12 |
 | 2026-12-02T16:59:07Z | Warren / BRK.Bx `F48FcV…` | TP1 | 0.05308 | 14.33 |
@@ -61,3 +60,4 @@
 | 2026-12-03T09:47:28Z | PQC / SOL `kQ7vLo…` | BELI | 0.000475 | 12.12 |
 | 2026-12-03T10:47:28Z | PQC / SOL `kQ7vLo…` | STOP | 0.0003124 | 7.51 |
 | 2026-12-03T10:47:28Z | VAULT / SOL `Fer4PK…` | BELI | 7.625e-05 | 12.12 |
+| 2026-12-03T13:56:32Z | VAULT / SOL `Fer4PK…` | STOP | 5.137e-05 | 7.69 |
