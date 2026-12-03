@@ -212,12 +212,26 @@ def wajar(t, s):
 
 def label(t):
     """Label kelipatan dari rasio FDV (Dexscreener, fallback GT) + cek cocok dengan rasio harga (selisih < 2x)."""
-    f0 = t.get("fdv0_ds") or t.get("fdv0")
-    h0 = t.get("harga0_ds") if t.get("fdv0_ds") else t.get("harga0")
+    f0, h0 = awal(t)
     kf = t["fdv_maks"] / f0 if f0 and t.get("fdv_maks") else None
     kh = t["harga_maks"] / h0 if h0 and t.get("harga_maks") else None
-    cocok = bool(kf and kh and 0.5 < kh / kf < 2)
+    cocok = bool(kf and kh and 0.5 < kh / kf < 2 and f0 >= FDV_AWAL_MIN)
     return kf, kh, cocok
+
+
+FDV_AWAL_MIN = 1000  # v3 (4 Des 2026): FDV awal < $1.000 mustahil untuk token pump.fun/pumpswap -> label tidak dipakai
+
+
+def awal(t):
+    """Titik awal label (FDV, harga). v3 (4 Des 2026): bila FDV awal Dexscreener dan GeckoTerminal berbeda >= 2x,
+    pakai yang LEBIH BESAR (konservatif). Kasus: TERMINUS FDV awal DS ±$38 vs GT $14.203 -> kelipatan palsu 149x
+    padahal FDV puncak $5.678 di bawah FDV awal GT."""
+    fd, hd, fg, hg = t.get("fdv0_ds"), t.get("harga0_ds"), t.get("fdv0"), t.get("harga0")
+    if fd and hd and fg and hg and not 0.5 < fd / fg < 2:
+        return (fd, hd) if fd > fg else (fg, hg)
+    if fd and hd:
+        return fd, hd
+    return fg, hg
 
 
 def bersihkan_v2(t):
@@ -317,7 +331,7 @@ def paper(posisi, jurnal, mint, d, umur_menit, tok, paksa=False, tanpa_batas=Fal
         jurnal["pernah"].append(mint)
         posisi[mint] = {"t_masuk": NOW, "harga_masuk": harga * (1 + biaya), "usd": usd, "sisa": 1.0,
                         "puncak": harga, "tp1": False, "tp2": False, "terima_usd": 0.0, "nama": tok.get("nama"),
-                        "fdv_masuk": d.get("fdv"), "liq_masuk": d.get("likuiditas")}
+                        "fdv_masuk": d.get("fdv"), "liq_masuk": d.get("likuiditas"), "quote": d.get("quote")}
         jurnal["log"].append([iso(NOW), mint, tok.get("nama"), "BELI", round(harga, 12), round(usd, 2)])
         return
     if pos["sisa"] <= 0:
@@ -531,16 +545,18 @@ def ekspor_aktif(reg, trades, posisi, jurnal):
     rows = [[m] + r for m, tr in trades.items() for r in tr]
     teks = "mint,ts,wallet,jenis,usd,harga,tx\n" + "".join(",".join("" if v is None else str(v) for v in r) + "\n" for r in rows)
     (DATA / "trades-aktif.csv.gz").write_bytes(gzip.compress(teks.encode(), mtime=0))
-    kol = ["mint", "nama", "t_masuk", "harga_masuk", "usd", "sisa", "puncak", "tp1", "tp2", "terima_usd", "fdv_masuk", "liq_masuk"]
+    kol = ["mint", "nama", "t_masuk", "harga_masuk", "usd", "sisa", "puncak", "tp1", "tp2", "terima_usd", "fdv_masuk", "liq_masuk",
+           "quote"]
+    q_ = lambda m, p: dict(p, mint=m, quote=p.get("quote") or (reg.get(m) or {}).get("quote", ""))
     teks = ",".join(kol) + "\n" + "".join(
-        ",".join(str(dict(p, mint=m).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in posisi.items())
+        ",".join(str(q_(m, p).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in posisi.items())
     (HASIL / "paper-f0-posisi.csv").write_text(teks)
     teks = "waktu,mint,nama,aksi,harga,usd\n" + "".join(",".join(str(v).replace(",", " ") for v in r) + "\n" for r in jurnal["log"])
     (HASIL / "paper-f0-log.csv").write_text(teks)
     for nama in ("f0s", "acak"):
         pos_ = load(f"{nama}_posisi.json.gz", {})
         teks = ",".join(kol) + "\n" + "".join(
-            ",".join(str(dict(p, mint=m).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in pos_.items())
+            ",".join(str(q_(m, p).get(k, "")).replace(",", " ") for k in kol) + "\n" for m, p in pos_.items())
         (HASIL / f"paper-{nama}-posisi.csv").write_text(teks)
 
 
@@ -607,7 +623,7 @@ def tulis_status(reg, trades, posisi, jurnal, n_baru, n_trade, n_perlu, n_snap):
           "## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)\n",
           "| Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |", "|---|---|---|---|---|---|"]
     for k, m, t in top:
-        md.append(f"| {t.get('nama')} `{m[:6]}…` | {t.get('dex')} | {t.get('umur0_menit')} | ${(t.get('fdv0') or 0):,.0f} | ${(t.get('fdv_maks') or 0):,.0f} | {k:,.1f}× |")
+        md.append(f"| {t.get('nama')} `{m[:6]}…` | {t.get('dex')} | {t.get('umur0_menit')} | ${(awal(t)[0] or 0):,.0f} | ${(t.get('fdv_maks') or 0):,.0f} | {k:,.1f}× |")
     md += ["\n## Paper F0 (virtual, aturan arsip #35, belum teruji)\n",
            f"- Posisi: {rp['posisi_total']} (selesai {rp['selesai']}, terbuka {rp['terbuka']}, selesai untung {rp['menang_selesai']})",
            f"- Modal terpakai Rp{rp['modal_terpakai_idr']:,}; uang sudah kembali Rp{rp['uang_kembali_idr']:,} (posisi terbuka belum dihitung); kas tersisa Rp{rp['kas_idr']:,} dari modal Rp{CFG['paper_f0']['modal_idr']:,}\n",

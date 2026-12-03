@@ -53,6 +53,11 @@ def muat_token():
             continue
         fd0 = fl(r.get("fdv0_ds")) or f0
         hd0 = fl(r.get("harga0_ds")) if fl(r.get("fdv0_ds")) else h0
+        if fl(r.get("fdv0_ds")) and hd0 and f0 and h0 and not 0.5 < fd0 / f0 < 2 and f0 > fd0:
+            fd0, hd0 = f0, h0  # v3 (4 Des): awal DS jauh di bawah GT -> pakai GT (konservatif, sama dengan mc1_rekam.awal)
+        if fd0 and fd0 < 1000:
+            buang["FDV awal < $1.000 (mustahil)"] += 1
+            continue
         kf = fm / fd0 if fm and fd0 else None
         kh = hm / hd0 if hm and hd0 else None
         if kf and kh and not 0.5 < kh / kf < 2:
