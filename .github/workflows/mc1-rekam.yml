@@ -42,6 +42,8 @@ jobs:
         run: |
           git config user.name "desk-bot"
           git config user.email "desk-bot@users.noreply.github.com"
+          # run yang menunggu antrean / dispatch memakai commit lama: sinkron dulu ke main terbaru (4 Des 2026)
+          git pull -q --rebase origin main || true
           mulai=$(date +%s)
           for i in 1 2 3 4 5 6 7 8; do
             awal=$(date +%s)
@@ -49,7 +51,8 @@ jobs:
             export MC1_EKSPOR_AKTIF=""
             git add memecoin/data memecoin/hasil 2>/dev/null || true
             git diff --cached --quiet || git commit -q -m "MC1 memecoin $(TZ=Asia/Jakarta date '+%Y-%m-%d %H:%M')"
-            git pull -q --rebase origin main && git push -q || echo "push gagal putaran $i"
+            # bentrok (mis. file status ditulis dua run): versi putaran ini yang dipakai; jangan sampai tersangkut di tengah rebase
+            git pull -q --rebase -X theirs origin main && git push -q || { git rebase --abort 2>/dev/null; echo "push gagal putaran $i"; }
             sekarang=$(date +%s)
             if [ $((sekarang - mulai)) -gt 6000 ]; then break; fi
             tidur=$((900 - (sekarang - awal)))
