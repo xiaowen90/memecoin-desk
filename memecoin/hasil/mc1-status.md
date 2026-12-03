@@ -1,11 +1,11 @@
-# MC1 status perekam memecoin (2026-12-03T18:43:17Z)
+# MC1 status perekam memecoin (2026-12-03T18:58:17Z)
 
-- Token dilacak: **2006** (baru run ini: 21); trade awal tersimpan: 1379 token (run ini 13)
-- Snapshot run ini: 653/657; panggilan GT 26, Dexscreener 22, gagal 0
-- Pool GT run ini: 162; dilewati: sudah dilacak 30, FDV < $5,000 87 (median $1,963), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **2033** (baru run ini: 27); trade awal tersimpan: 1399 token (run ini 20)
+- Snapshot run ini: 620/624; panggilan GT 33, Dexscreener 21, gagal 0
+- Pool GT run ini: 152; dilewati: sudah dilacak 30, FDV < $5,000 71 (median $1,884), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 59; token dengan harga maks dibersihkan: 38
+- Snapshot ditolak saringan kewajaran run ini: 55; token dengan harga maks dibersihkan: 38
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 95; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 141 (selesai 125, untung 37), modal Rp28,200,000, kembali Rp33,059,391; ACAK pita FDV/umur sama: posisi 141 (selesai 134, untung 10), modal Rp28,200,000, kembali Rp23,555,053
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 141 (selesai 126, untung 37), modal Rp28,200,000, kembali Rp33,633,193; ACAK pita FDV/umur sama: posisi 141 (selesai 137, untung 10), modal Rp28,200,000, kembali Rp23,953,566
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
