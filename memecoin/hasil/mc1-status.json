@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-03T11:37:00Z",
- "dilacak": 1308,
- "trade_token": 942,
+ "waktu": "2026-12-03T11:51:59Z",
+ "dilacak": 1342,
+ "trade_token": 961,
  "paper": {
   "posisi_total": 71,
   "selesai": 70,
@@ -12,33 +12,33 @@
   "kas_idr": 1005
  },
  "stat": {
-  "panggilan_gt": 23,
-  "panggilan_ds": 38,
+  "panggilan_gt": 32,
+  "panggilan_ds": 21,
   "gagal": 0,
-  "gt_pool": 166,
-  "lewat_fdv_kecil": 97,
+  "gt_pool": 183,
+  "lewat_fdv_kecil": 92,
   "fdv_awal_dibuang": 1,
-  "lewat_sudah_dilacak": 33,
-  "lewat_tua": 23,
-  "fdv_kecil_median": 1803,
-  "snap_aneh": 84,
+  "lewat_sudah_dilacak": 34,
+  "lewat_tua": 22,
+  "fdv_kecil_median": 1818,
+  "snap_aneh": 53,
   "f0s": {
-   "posisi_total": 103,
-   "selesai": 89,
-   "terbuka": 14,
+   "posisi_total": 106,
+   "selesai": 90,
+   "terbuka": 16,
    "menang_selesai": 24,
-   "modal_terpakai_idr": 20600000,
-   "uang_kembali_idr": 14846871,
-   "kas_idr": -753129
+   "modal_terpakai_idr": 21200000,
+   "uang_kembali_idr": 17510961,
+   "kas_idr": 1310961
   },
   "acak": {
-   "posisi_total": 103,
-   "selesai": 96,
-   "terbuka": 7,
+   "posisi_total": 106,
+   "selesai": 98,
+   "terbuka": 8,
    "menang_selesai": 7,
-   "modal_terpakai_idr": 20600000,
-   "uang_kembali_idr": 16857344,
-   "kas_idr": 1257344
+   "modal_terpakai_idr": 21200000,
+   "uang_kembali_idr": 17165979,
+   "kas_idr": 965979
   }
  }
 }
