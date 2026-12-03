@@ -1,8 +1,8 @@
-# MC1 status perekam memecoin (2026-12-02T23:41:32Z)
+# MC1 status perekam memecoin (2026-12-02T23:56:31Z)
 
-- Token dilacak: **466** (baru run ini: 12); trade awal tersimpan: 296 token (run ini 9)
-- Snapshot run ini: 259/259; panggilan GT 22, Dexscreener 13, gagal 0
-- Pool GT run ini: 156; dilewati: sudah dilacak 30, FDV < $5,000 93 (median $1,971), umur > 45 hari 21; FDV kosong di GT 105 (diisi Dexscreener 95)
+- Token dilacak: **483** (baru run ini: 17); trade awal tersimpan: 310 token (run ini 14)
+- Snapshot run ini: 279/279; panggilan GT 27, Dexscreener 14, gagal 0
+- Pool GT run ini: 169; dilewati: sudah dilacak 30, FDV < $5,000 101 (median $1,972), umur > 45 hari 21; FDV kosong di GT 117 (diisi Dexscreener 108)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 3 (dari 15 teratas)
 
 - Snapshot ditolak saringan kewajaran run ini: 19; token dengan harga maks dibersihkan: 8
@@ -14,7 +14,7 @@
 | WLFI / SOL `HmGQsY…` | meteora-dlmm-pro | 3.0 | $123,971 | $317,813 | 15.6× |
 | Buffett / SOL `H8FBzK…` | pumpswap | 3.1 | $8,404 | $138,302 | 14.4× |
 | Soratan / SPCXx `6JAnNq…` | raydium | 1.9 | $20,898 | $306,167 | 12.2× |
-| Gold / SOL `6fzqYH…` | pumpswap | 4.7 | $7,745 | $67,917 | 7.4× |
+| Gold / SOL `6fzqYH…` | pumpswap | 4.7 | $7,745 | $90,991 | 9.9× |
 | BASKET / SOL `3Tg6Yn…` | raydium | 1372.6 | $737,136 | $1,077,381 | 7.0× |
 | STEADY / SOL `AvvXpC…` | raydium | 836.0 | $66,591 | $778,262 | 7.0× |
 | MWG / SOL `2317Z3…` | pump-fun | 3.4 | $7,063 | $13,438 | 6.7× |
@@ -32,7 +32,7 @@
 - Posisi: 66 (selesai 62, terbuka 4, selesai untung 10)
 - Modal terpakai Rp13,200,000; uang sudah kembali Rp8,337,683 (posisi terbuka belum dihitung); kas tersisa Rp137,683 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 25 (selesai 14, untung 4), modal Rp5,000,000, kembali Rp2,712,123; ACAK pita FDV/umur sama: posisi 25 (selesai 20, untung 2), modal Rp5,000,000, kembali Rp3,278,354
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 26 (selesai 17, untung 5), modal Rp5,200,000, kembali Rp3,153,102; ACAK pita FDV/umur sama: posisi 26 (selesai 21, untung 2), modal Rp5,200,000, kembali Rp3,466,704
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
