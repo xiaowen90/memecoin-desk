@@ -1,12 +1,12 @@
-# MC1 status perekam memecoin (2026-12-04T20:06:08Z)
+# MC1 status perekam memecoin (2026-12-04T20:21:08Z)
 
-- Token dilacak: **3227** (baru run ini: 25); trade awal tersimpan: 1987 token (run ini 16)
-- Snapshot run ini: 1203/1241; panggilan GT 29, Dexscreener 42, gagal 0
-- Pool GT run ini: 189; dilewati: sudah dilacak 31, FDV < $5,000 109 (median $1,761), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3214** (baru run ini: 18); trade awal tersimpan: 1974 token (run ini 8)
+- Snapshot run ini: 1200/1213; panggilan GT 21, Dexscreener 41, gagal 0
+- Pool GT run ini: 164; dilewati: sudah dilacak 32, FDV < $5,000 91 (median $1,865), umur > 45 hari 23; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 83; token dengan harga maks dibersihkan: 7
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 2027; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 75; token dengan harga maks dibersihkan: 7
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 2003; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -20,12 +20,12 @@
 | Epstein Files / SOL `GiebZg…` | pump-fun | 4.5 | $5,455 | $155,387 | 28.5× |
 | Buffett / SOL `EhF3iX…` | pumpswap | 2.4 | $7,537 | $176,758 | 23.5× |
 | GCM / SOL `9nYQ76…` | pump-fun | 4.1 | $44,287 | $764,371 | 17.3× |
-| 蚁巢 / SOL `8mhNx7…` | pumpswap | 2.7 | $17,240 | $275,380 | 16.0× |
 | Buffett / SOL `D1chnX…` | pumpswap | 2.0 | $7,919 | $125,098 | 15.8× |
 | MUSK / SOL `AUssYw…` | pumpswap | 6.5 | $8,755 | $121,364 | 13.9× |
 | QI / SOL `DATiqU…` | pumpswap | 3.2 | $10,174 | $138,790 | 13.6× |
 | SLOP / SOL `SKa94x…` | pump-fun | 8.3 | $49,317 | $639,257 | 13.0× |
 | Soratan / SPCXx `6JAnNq…` | raydium | 1.9 | $25,083 | $306,167 | 12.2× |
+| ZCAT / SOL `7xnTtX…` | pumpswap | 1.0 | $7,905 | $88,704 | 11.2× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
