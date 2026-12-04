@@ -1,21 +1,21 @@
-# MC1 status perekam memecoin (2026-12-04T17:44:24Z)
+# MC1 status perekam memecoin (2026-12-04T17:59:24Z)
 
-- Token dilacak: **3217** (baru run ini: 26); trade awal tersimpan: 1967 token (run ini 22)
-- Snapshot run ini: 1219/1250; panggilan GT 35, Dexscreener 42, gagal 0
-- Pool GT run ini: 177; dilewati: sudah dilacak 32, FDV < $5,000 95 (median $1,856), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3227** (baru run ini: 23); trade awal tersimpan: 1977 token (run ini 18)
+- Snapshot run ini: 1288/1322; panggilan GT 31, Dexscreener 45, gagal 0
+- Pool GT run ini: 179; dilewati: sudah dilacak 31, FDV < $5,000 101 (median $1,832), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 73; token dengan harga maks dibersihkan: 7
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 256; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 84; token dengan harga maks dibersihkan: 7
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 255; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
 |---|---|---|---|---|---|
 | PQC / SOL `4ZKxbt…` | pump-fun | 5.2 | $2,608 | $189,766 | 72.7× |
 | RSA / SOL `9Y6QAk…` | pumpswap | 2.3 | $27,667 | $1,607,265 | 58.1× |
+| Jesus / SOL `4nudep…` | pumpswap | 7.2 | $20,723 | $1,136,290 | 54.8× |
 | AFTERHOURS / SOL `AhxByG…` | pumpswap | 7.6 | $76,739 | $3,703,889 | 48.3× |
 | QRL / SOL `EPAFGg…` | pumpswap | 2.6 | $65,911 | $2,970,989 | 45.1× |
-| Jesus / SOL `4nudep…` | pumpswap | 7.2 | $20,723 | $704,531 | 34.0× |
 | CATE / SOL `crTQkn…` | pumpswap | 1.3 | $7,824 | $225,549 | 28.8× |
 | Epstein Files / SOL `GiebZg…` | pump-fun | 4.5 | $5,455 | $155,387 | 28.5× |
 | Galactic / SOL `4Th68F…` | pumpswap | 4.1 | $18,227 | $477,271 | 26.2× |
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 294 (selesai 282, untung 93), modal Rp58,800,000, kembali Rp74,537,968; ACAK pita FDV/umur sama: posisi 294 (selesai 281, untung 18), modal Rp58,800,000, kembali Rp50,300,941
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 296 (selesai 282, untung 93), modal Rp59,200,000, kembali Rp74,537,968; ACAK pita FDV/umur sama: posisi 296 (selesai 282, untung 18), modal Rp59,200,000, kembali Rp50,489,291
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
