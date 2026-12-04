@@ -1,12 +1,12 @@
-# MC1 status perekam memecoin (2026-12-04T11:48:03Z)
+# MC1 status perekam memecoin (2026-12-04T11:55:04Z)
 
-- Token dilacak: **3086** (baru run ini: 31); trade awal tersimpan: 1889 token (run ini 15)
-- Snapshot run ini: 1100/1103; panggilan GT 28, Dexscreener 37, gagal 0
-- Pool GT run ini: 193; dilewati: sudah dilacak 32, FDV < $5,000 106 (median $1,893), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3087** (baru run ini: 34); trade awal tersimpan: 1886 token (run ini 15)
+- Snapshot run ini: 843/845; panggilan GT 28, Dexscreener 29, gagal 0
+- Pool GT run ini: 217; dilewati: sudah dilacak 33, FDV < $5,000 126 (median $1,878), umur > 45 hari 24; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 69; token dengan harga maks dibersihkan: 7
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 216; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 58; token dengan harga maks dibersihkan: 7
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 217; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -23,8 +23,8 @@
 | TERMINUS / SOL `E4jdfL…` | pumpswap | 2.5 | $7,415 | $168,399 | 22.7× |
 | GCM / SOL `9nYQ76…` | pump-fun | 4.1 | $44,287 | $764,371 | 17.3× |
 | 蚁巢 / SOL `8mhNx7…` | pumpswap | 2.7 | $17,240 | $275,380 | 16.0× |
+| CATE / SOL `crTQkn…` | pumpswap | 1.3 | $7,824 | $117,265 | 15.0× |
 | Kibo / SOL `8emAgu…` | pumpswap | 2.3 | $12,190 | $178,677 | 14.7× |
-| CATE / SOL `crTQkn…` | pumpswap | 1.3 | $7,824 | $112,845 | 14.4× |
 | QI / SOL `DATiqU…` | pumpswap | 3.2 | $10,174 | $138,790 | 13.6× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 247 (selesai 228, untung 79), modal Rp49,400,000, kembali Rp67,178,772; ACAK pita FDV/umur sama: posisi 247 (selesai 233, untung 15), modal Rp49,400,000, kembali Rp41,820,299
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 248 (selesai 231, untung 80), modal Rp49,600,000, kembali Rp67,573,639; ACAK pita FDV/umur sama: posisi 248 (selesai 235, untung 16), modal Rp49,600,000, kembali Rp42,237,428
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
