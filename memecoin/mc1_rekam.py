@@ -215,7 +215,7 @@ def label(t):
     f0, h0 = awal(t)
     kf = t["fdv_maks"] / f0 if f0 and t.get("fdv_maks") else None
     kh = t["harga_maks"] / h0 if h0 and t.get("harga_maks") else None
-    cocok = bool(kf and kh and 0.5 < kh / kf < 2 and f0 >= FDV_AWAL_MIN)
+    cocok = bool(kf and kh and 0.5 < kh / kf < 2 and f0 >= FDV_AWAL_MIN and not t.get("maks_mati"))
     return kf, kh, cocok
 
 
@@ -286,14 +286,39 @@ def perbarui_token(t, s):
         t["sup_ds"] = ((t.get("sup_ds") or []) + [s["fdv"] / s["harga"]])[-9:]
     t["harga_akhir"], t["fdv_akhir"], t["liq_akhir"], t["t_akhir"] = s["harga"], s["fdv"], s["likuiditas"], NOW
     t["n_snap"] = t.get("n_snap", 0) + 1
-    if s["harga"] and (t.get("harga_maks") or 0) < s["harga"]:
-        t["harga_maks"], t["t_maks"], t["fdv_maks"] = s["harga"], NOW, s["fdv"]
+    # v4 (5 Des 2026): snapshot dengan likuiditas < $500 (pool mati/LP ditarik) TIDAK dipakai untuk harga maks, label,
+    # maupun paper: harga Dexscreener di pool kosong bisa melonjak palsu (BEAST 225x, QRL 45x dengan likuiditas $0).
+    hidup = hidup_snap(s)
+    if hidup and s["harga"] and (t.get("harga_maks") or 0) < s["harga"]:
+        t["harga_maks"], t["t_maks"], t["fdv_maks"], t["liq_saat_maks"] = s["harga"], NOW, s["fdv"], s["likuiditas"]
     t["liq_maks"] = max(t.get("liq_maks") or 0, s["likuiditas"] or 0)
     umur = NOW - t["t0"]
     for k, sec in CHECK:
         if umur >= sec and ("p_" + k) not in t:
-            t["p_" + k] = s["harga"]
+            t["p_" + k] = s["harga"] if hidup else 0.0   # pool mati = tidak bisa dijual = 0
     t["mati"] = 0 if (s["likuiditas"] or 0) >= 500 else t.get("mati", 0) + 1
+
+
+LIQ_HIDUP = 500
+
+
+def hidup_snap(s):
+    return (s.get("likuiditas") or 0) >= LIQ_HIDUP
+
+
+def bersihkan_v4(t):
+    """Satu kali (5 Des 2026): token yang harga maksnya tercatat saat pool sudah mati (likuiditas akhir < $500 dan
+    puncak = harga akhir, atau puncak jatuh di dalam deretan snapshot mati) -> label tidak dipakai (maks_mati = 1)."""
+    if t.get("dibersihkan_v4"):
+        return
+    t["dibersihkan_v4"] = 1
+    la, ha, hm, tm, ta, mati = (t.get(k) for k in ("liq_akhir", "harga_akhir", "harga_maks", "t_maks", "t_akhir", "mati"))
+    if la is None or la >= LIQ_HIDUP or not hm:
+        return
+    beku = bool(ha and abs(ha / hm - 1) < 1e-9)
+    dalam = bool(mati and tm and ta and tm >= ta - (mati - 1) * 900)
+    if beku or dalam:
+        t["maks_mati"] = 1
 
 
 # ---------- 4. paper F0 ----------
@@ -318,8 +343,13 @@ def paper(posisi, jurnal, mint, d, umur_menit, tok, paksa=False, tanpa_batas=Fal
     usd = P["ukuran_idr"] / P["kurs_idr_per_usd"]
     pos = posisi.get(mint)
     harga = d.get("harga")
-    if not harga:
+    if pos is not None and pos["sisa"] > 0 and d.get("mati_total"):
+        # v4: pool mati 3x berturut -> tidak bisa dijual, nilai 0 (bukan harga terakhir Dexscreener yang bisa palsu)
+        pos["sisa"] = 0.0
+        jurnal["log"].append([iso(NOW), mint, pos["nama"], "MATI", 0, 0.0])
         return
+    if not harga or not hidup_snap(d):
+        return  # snapshot pool mati / tanpa harga: tidak beli, tidak jual
     if pos is None:
         terbuka = sum(1 for p in posisi.values() if p["sisa"] > 0)
         kas = jurnal.setdefault("kas_usd", P["modal_idr"] / P["kurs_idr_per_usd"])
@@ -407,6 +437,7 @@ def main():
     for t in reg.values():
         bersihkan(t)
         bersihkan_v2(t)
+        bersihkan_v4(t)
     aneh = [m for m, t in reg.items() if fdv_awal_aneh(t.get("fdv0"), t.get("umur0_menit") or 1e9)]
     if aneh:
         ekspor(reg, trades, aneh, alasan="dibuang_fdv_awal")
@@ -564,7 +595,7 @@ KOLOM = ["mint", "nama", "dex", "sumber", "dibuat", "t0", "umur0_menit", "harga0
          "jual1j_0", "pembeli1j_0", "f0_0", "harga_maks", "t_maks", "fdv_maks", "liq_maks", "p_h1", "p_h6", "p_h24", "p_d3",
          "p_d7", "harga_akhir", "fdv_akhir", "liq_akhir", "t_akhir", "n_snap", "mati", "trade_direkam", "kelipatan_maks", "alasan",
          "harga0_ds", "kelipatan_ds", "quote", "snap_aneh", "maks_dibersihkan",
-         "fdv0_ds", "kelipatan_fdv", "label_cocok", "snap_tak_cocok"]
+         "fdv0_ds", "kelipatan_fdv", "label_cocok", "snap_tak_cocok", "maks_mati", "liq_saat_maks"]
 
 
 def baris_token(t, m, alasan):
