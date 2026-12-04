@@ -1,12 +1,12 @@
-# MC1 status perekam memecoin (2026-12-04T18:14:24Z)
+# MC1 status perekam memecoin (2026-12-04T18:29:24Z)
 
-- Token dilacak: **3237** (baru run ini: 25); trade awal tersimpan: 1986 token (run ini 16)
-- Snapshot run ini: 1211/1220; panggilan GT 29, Dexscreener 41, gagal 0
-- Pool GT run ini: 166; dilewati: sudah dilacak 33, FDV < $5,000 85 (median $1,792), umur > 45 hari 23; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3239** (baru run ini: 18); trade awal tersimpan: 1984 token (run ini 10)
+- Snapshot run ini: 1378/1442; panggilan GT 23, Dexscreener 49, gagal 0
+- Pool GT run ini: 146; dilewati: sudah dilacak 32, FDV < $5,000 72 (median $1,878), umur > 45 hari 23; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 69; token dengan harga maks dibersihkan: 7
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 257; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 74; token dengan harga maks dibersihkan: 7
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 257; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 1
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 298 (selesai 283, untung 93), modal Rp59,600,000, kembali Rp86,481,889; ACAK pita FDV/umur sama: posisi 298 (selesai 284, untung 18), modal Rp59,600,000, kembali Rp50,865,990
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 299 (selesai 285, untung 93), modal Rp59,800,000, kembali Rp86,577,711; ACAK pita FDV/umur sama: posisi 299 (selesai 286, untung 18), modal Rp59,800,000, kembali Rp51,242,689
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
