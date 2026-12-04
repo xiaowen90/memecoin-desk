@@ -1,56 +1,71 @@
 {
- "waktu": 1796332487.5367167,
+ "waktu": 1796413659.4480898,
  "f0": {
-  "n_acak": 67,
-  "n_f0": 30,
+  "n_acak": 122,
+  "n_f0": 46,
   "acak": {
-   "n": 67,
-   "rata": -0.6961910641887042,
-   "median": -0.9999795181577469,
-   "x2": 0.029850746268656716,
-   "mati": 0.5223880597014925
+   "n": 122,
+   "rata": -0.7938254119351728,
+   "median": -1.0,
+   "x2": 0.02459016393442623,
+   "mati": 0.6639344262295082
   },
   "f0": {
-   "n": 30,
-   "rata": -0.6214552820458459,
-   "median": -0.8563938022670039,
-   "x2": 0.03333333333333333,
-   "mati": 0.2
+   "n": 46,
+   "rata": -0.7473938845085367,
+   "median": -0.9689237918836457,
+   "x2": 0.021739130434782608,
+   "mati": 0.41304347826086957
   },
-  "p": 0.28347165283471654,
+  "p": 0.30456954304569545,
   "paper-f0-posisi.csv": {
-   "selesai": 65,
+   "selesai": 71,
    "menang": 12,
-   "exp": -0.33139090917196495,
-   "bersih_idr": -4308081.819235544,
-   "terbuka": 3
+   "exp": -0.34310582983238574,
+   "bersih_idr": -4872102.783619877,
+   "terbuka": 0,
+   "exp_koreksi": -0.376662427928258,
+   "n_koreksi": 2,
+   "n_v4": 0,
+   "exp_v4": null,
+   "menang_v4": 0
   },
   "paper-f0s-posisi.csv": {
-   "selesai": 73,
-   "menang": 17,
-   "exp": -0.28543177760091454,
-   "bersih_idr": -4167303.9529733537,
-   "terbuka": 15
+   "selesai": 197,
+   "menang": 64,
+   "exp": 0.2975830680852071,
+   "bersih_idr": 11724772.882557165,
+   "terbuka": 22,
+   "exp_koreksi": -0.48469841538920894,
+   "n_koreksi": 35,
+   "n_v4": 0,
+   "exp_v4": null,
+   "menang_v4": 0
   },
   "paper-acak-posisi.csv": {
-   "selesai": 81,
-   "menang": 5,
-   "exp": -0.1609756218069438,
-   "bersih_idr": -2607805.0732724876,
-   "terbuka": 7
+   "selesai": 206,
+   "menang": 13,
+   "exp": -0.11972158700279371,
+   "bersih_idr": -4932529.38451508,
+   "terbuka": 13,
+   "exp_koreksi": -0.15570126846148982,
+   "n_koreksi": 6,
+   "n_v4": 0,
+   "exp_v4": null,
+   "menang_v4": 0
   }
  },
  "mc2": {
-  "berlabel": 217,
-  "menang10": 4,
+  "berlabel": 344,
+  "menang10": 2,
   "menang100": 0,
-  "mati": 183,
-  "total": 2401
+  "mati": 298,
+  "total": 4776
  },
  "mc3": {
-  "token_berlabel_dgn_trade": 101,
-  "pemenang_dgn_trade": 1,
-  "wallet": 7007,
+  "token_berlabel_dgn_trade": 149,
+  "pemenang_dgn_trade": 0,
+  "wallet": 10198,
   "kandidat": 0
  }
 }
