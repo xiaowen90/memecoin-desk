@@ -1,23 +1,23 @@
 {
- "waktu": 1796413659.4480898,
+ "waktu": 1796415473.926688,
  "f0": {
-  "n_acak": 122,
-  "n_f0": 46,
+  "n_acak": 153,
+  "n_f0": 58,
   "acak": {
-   "n": 122,
-   "rata": -0.7938254119351728,
+   "n": 153,
+   "rata": -0.8224127028148734,
    "median": -1.0,
-   "x2": 0.02459016393442623,
-   "mati": 0.6639344262295082
+   "x2": 0.0196078431372549,
+   "mati": 0.7124183006535948
   },
   "f0": {
-   "n": 46,
-   "rata": -0.7473938845085367,
-   "median": -0.9689237918836457,
-   "x2": 0.021739130434782608,
-   "mati": 0.41304347826086957
+   "n": 58,
+   "rata": -0.7996572187481498,
+   "median": -1.0,
+   "x2": 0.017241379310344827,
+   "mati": 0.5344827586206896
   },
-  "p": 0.30456954304569545,
+  "p": 0.3732626737326267,
   "paper-f0-posisi.csv": {
    "selesai": 71,
    "menang": 12,
@@ -31,41 +31,41 @@
    "menang_v4": 0
   },
   "paper-f0s-posisi.csv": {
-   "selesai": 197,
-   "menang": 64,
-   "exp": 0.2975830680852071,
-   "bersih_idr": 11724772.882557165,
-   "terbuka": 22,
-   "exp_koreksi": -0.48469841538920894,
-   "n_koreksi": 35,
+   "selesai": 290,
+   "menang": 94,
+   "exp": 0.5317058020204273,
+   "bersih_idr": 30838936.51718479,
+   "terbuka": 18,
+   "exp_koreksi": -0.2014117183644413,
+   "n_koreksi": 49,
    "n_v4": 0,
    "exp_v4": null,
    "menang_v4": 0
   },
   "paper-acak-posisi.csv": {
-   "selesai": 206,
-   "menang": 13,
-   "exp": -0.11972158700279371,
-   "bersih_idr": -4932529.38451508,
+   "selesai": 295,
+   "menang": 18,
+   "exp": -0.11977530107566796,
+   "bersih_idr": -7066742.7634643745,
    "terbuka": 13,
-   "exp_koreksi": -0.15570126846148982,
-   "n_koreksi": 6,
+   "exp_koreksi": -0.14877771074989996,
+   "n_koreksi": 7,
    "n_v4": 0,
    "exp_v4": null,
    "menang_v4": 0
   }
  },
  "mc2": {
-  "berlabel": 344,
+  "berlabel": 370,
   "menang10": 2,
   "menang100": 0,
-  "mati": 298,
-  "total": 4776
+  "mati": 322,
+  "total": 6104
  },
  "mc3": {
-  "token_berlabel_dgn_trade": 149,
+  "token_berlabel_dgn_trade": 158,
   "pemenang_dgn_trade": 0,
-  "wallet": 10198,
+  "wallet": 10691,
   "kandidat": 0
  }
 }
