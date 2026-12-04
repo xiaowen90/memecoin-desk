@@ -14,6 +14,7 @@ DATA, HASIL = ROOT / "data", ROOT / "hasil"
 NOW = time.time()
 BIAYA = 0.03
 SEED = 20261203
+V4_MULAI = 1796418000  # 4 Des 2026 21:00 UTC: perekam v4 (snapshot pool mati tidak dipakai untuk paper); buku dinilai ulang sejak ini
 
 
 def fl(x):
@@ -63,6 +64,16 @@ def muat_token():
         if kf and kh and not 0.5 < kh / kf < 2:
             buang["label tidak cocok (rasio harga vs FDV >= 2x)"] += 1
             continue
+        # v4 (5 Des 2026): puncak tercatat saat pool sudah mati (likuiditas < $500) = harga palsu -> label tidak dipakai.
+        # Baris lama belum punya kolom maks_mati: tanda dihitung ulang dari likuiditas akhir, harga akhir = puncak,
+        # atau waktu puncak di dalam deretan snapshot mati. Token TETAP dihitung di bagian A (return 24 jam) bila datanya ada.
+        la, ha_, ta, tm, mt = (fl(r.get(k)) for k in ("liq_akhir", "harga_akhir", "t_akhir", "t_maks", "mati"))
+        beku = bool(la is not None and la < 500 and hm and ((ha_ and abs(ha_ / hm - 1) < 1e-9)
+                                                          or (mt and tm and ta and tm >= ta - (mt - 1) * 900)))
+        r["_beku"] = beku or str(r.get("maks_mati")) in ("1", "1.0")
+        if r["_beku"] and kf and kf > 1.5:
+            buang["label tidak dipakai: puncak dari snapshot pool mati (tetap di bagian A)"] += 1
+            r["_label_mati"] = True
         r["_kf"] = kf if kf else 1.0
         hds = fl(r.get("harga0_ds"))
         ha, fa = fl(r.get("harga_akhir")), fl(r.get("fdv_akhir"))
@@ -118,18 +129,31 @@ def bagian_f0(tok, rng):
                          ("Buku bayangan ACAK (1 token acak pita FDV/umur sama per sinyal F0, exit identik, sejak 3 Des)", "paper-acak-posisi.csv")):
         pos = baca_csv(HASIL / berkas)
         sel = [(fl(r["usd"]), fl(r["terima_usd"])) for r in pos if (fl(r.get("sisa")) or 0) <= 0 and fl(r.get("usd"))]
+        # koreksi pool mati (5 Des 2026): untung pada token yang puncaknya tercatat saat likuiditas < $500 dianggap 0
+        # (sebelum perbaikan v4, buku paper bisa "menjual" di harga palsu pool kosong)
+        sel_k = [(fl(r["usd"]), 0.0 if (tok.get(r["mint"], {}).get("_beku") and fl(r["terima_usd"]) > fl(r["usd"])) else fl(r["terima_usd"]))
+                 for r in pos if (fl(r.get("sisa")) or 0) <= 0 and fl(r.get("usd"))]
         terb = [r for r in pos if (fl(r.get("sisa")) or 0) > 0]
         if not pos:
             continue
         hasil = [t / u - 1 for u, t in sel]
         kurs = 16500
+        hk = [t / u - 1 for u, t in sel_k]
+        v4 = [fl(r["terima_usd"]) / fl(r["usd"]) - 1 for r in pos
+              if (fl(r.get("sisa")) or 0) <= 0 and fl(r.get("usd")) and (fl(r.get("t_masuk")) or 0) >= V4_MULAI]
         P = dict(selesai=len(sel), menang=sum(1 for x in hasil if x > 0), exp=statistics.mean(hasil) if hasil else 0,
-                 bersih_idr=sum(t - u for u, t in sel) * kurs, terbuka=len(terb))
+                 bersih_idr=sum(t - u for u, t in sel) * kurs, terbuka=len(terb),
+                 exp_koreksi=statistics.mean(hk) if hk else 0, n_koreksi=sum(1 for a, b in zip(sel, sel_k) if a != b),
+                 n_v4=len(v4), exp_v4=statistics.mean(v4) if v4 else None, menang_v4=sum(1 for x in v4 if x > 0))
         out[berkas] = P
         md += [f"### {nama}", "",
                f"- Taruhan selesai: **{P['selesai']}** (menang {P['menang']}), posisi terbuka {P['terbuka']}",
                f"- Expectancy per taruhan setelah biaya: **{pc(P['exp'])}**; hasil bersih taruhan selesai: "
-               + f"Rp{P['bersih_idr']:,.0f}".replace(",", ".") + " (Rp200 rb/taruhan)", ""]
+               + f"Rp{P['bersih_idr']:,.0f}".replace(",", ".") + " (Rp200 rb/taruhan)",
+               f"- Setelah koreksi pool mati ({P['n_koreksi']} taruhan untung pada token yang puncaknya dari snapshot likuiditas < $500 dianggap 0): "
+               f"expectancy **{pc(P['exp_koreksi'])}** (batas bawah; angka sebenarnya di antara keduanya)",
+               f"- **Sejak perekam v4 (masuk ≥ 4 Des 21:00 UTC, data bersih):** {P['n_v4']} taruhan selesai (menang {P['menang_v4']})"
+               + (f", expectancy {pc(P['exp_v4'])}" if P["exp_v4"] is not None else ""), ""]
     return md, out
 
 
@@ -143,7 +167,7 @@ CIRI = [("FDV awal ($)", lambda r: fl(r.get("fdv0"))), ("Likuiditas awal ($)", l
 
 
 def bagian_mc2(tok):
-    lab = [r for r in tok.values() if r["_umur_lacak"] >= 7 * 86400]
+    lab = [r for r in tok.values() if r["_umur_lacak"] >= 7 * 86400 and not r.get("_label_mati")]
     for r in lab:
         r["_m10"], r["_m100"] = r["_kf"] >= 10, r["_kf"] >= 100
     n, w10, w100 = len(lab), sum(r["_m10"] for r in lab), sum(r["_m100"] for r in lab)
