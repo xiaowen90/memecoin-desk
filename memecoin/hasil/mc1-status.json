@@ -1,6 +1,6 @@
 {
- "waktu": "2026-12-04T23:17:46Z",
- "dilacak": 3219,
+ "waktu": "2026-12-04T23:32:47Z",
+ "dilacak": 3217,
  "trade_token": 1984,
  "paper": {
   "posisi_total": 71,
@@ -12,23 +12,24 @@
   "kas_idr": 127897
  },
  "stat": {
-  "panggilan_gt": 32,
-  "panggilan_ds": 40,
+  "panggilan_gt": 26,
+  "panggilan_ds": 39,
   "gagal": 0,
-  "gt_pool": 188,
-  "lewat_fdv_kecil": 110,
-  "lewat_sudah_dilacak": 31,
-  "lewat_tua": 24,
-  "fdv_kecil_median": 1639,
-  "snap_aneh": 79,
+  "gt_pool": 177,
+  "lewat_fdv_kecil": 99,
+  "fdv_awal_dibuang": 1,
+  "lewat_sudah_dilacak": 33,
+  "lewat_tua": 26,
+  "fdv_kecil_median": 1621,
+  "snap_aneh": 78,
   "f0s": {
    "posisi_total": 317,
-   "selesai": 306,
-   "terbuka": 11,
+   "selesai": 307,
+   "terbuka": 10,
    "menang_selesai": 96,
    "modal_terpakai_idr": 63400000,
-   "uang_kembali_idr": 91745871,
-   "kas_idr": 33345871
+   "uang_kembali_idr": 91881324,
+   "kas_idr": 33481324
   },
   "acak": {
    "posisi_total": 310,
