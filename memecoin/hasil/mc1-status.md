@@ -1,12 +1,12 @@
-# MC1 status perekam memecoin (2026-12-05T17:57:22Z)
+# MC1 status perekam memecoin (2026-12-05T18:12:22Z)
 
-- Token dilacak: **2998** (baru run ini: 23); trade awal tersimpan: 2183 token (run ini 17)
-- Snapshot run ini: 954/958; panggilan GT 30, Dexscreener 32, gagal 0
-- Pool GT run ini: 146; dilewati: sudah dilacak 27, FDV < $5,000 64 (median $1,637), umur > 45 hari 32; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3000** (baru run ini: 25); trade awal tersimpan: 2184 token (run ini 19)
+- Snapshot run ini: 1161/1192; panggilan GT 32, Dexscreener 40, gagal 0
+- Pool GT run ini: 201; dilewati: sudah dilacak 26, FDV < $5,000 117 (median $1,616), umur > 45 hari 33; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 91; token dengan harga maks dibersihkan: 9
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 171; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 98; token dengan harga maks dibersihkan: 9
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 152; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -25,7 +25,7 @@
 | SLOP / SOL `SKa94x…` | pump-fun | 8.3 | $49,317 | $660,769 | 13.4× |
 | PEAK / SOL `GHzEZ1…` | pumpswap | 2.4 | $8,314 | $110,425 | 13.3× |
 | NO / WBTC `YdfJ52…` | pump-fun | 2.5 | $24,587 | $322,851 | 13.1× |
-| Kibo / SOL `E7YFL9…` | pumpswap | 2.8 | $12,990 | $163,438 | 12.6× |
+| P=NIS / SOL `AGjzJ6…` | pumpswap | 4.2 | $9,713 | $124,252 | 12.8× |
 
 ## Paper F0 (virtual, aturan arsip #35, belum teruji)
 
