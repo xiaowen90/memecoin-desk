@@ -1,12 +1,12 @@
-# MC1 status perekam memecoin (2026-12-05T07:57:14Z)
+# MC1 status perekam memecoin (2026-12-05T08:12:14Z)
 
-- Token dilacak: **3053** (baru run ini: 14); trade awal tersimpan: 2018 token (run ini 8)
-- Snapshot run ini: 1170/1198; panggilan GT 21, Dexscreener 40, gagal 0
-- Pool GT run ini: 151; dilewati: sudah dilacak 28, FDV < $5,000 81 (median $1,620), umur > 45 hari 28; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3017** (baru run ini: 31); trade awal tersimpan: 2002 token (run ini 24)
+- Snapshot run ini: 1233/1254; panggilan GT 37, Dexscreener 42, gagal 0
+- Pool GT run ini: 204; dilewati: sudah dilacak 30, FDV < $5,000 116 (median $1,608), umur > 45 hari 27; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 77; token dengan harga maks dibersihkan: 7
-- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 1109; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
+- Snapshot ditolak saringan kewajaran run ini: 64; token dengan harga maks dibersihkan: 7
+- Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 1057; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
 | Token | DEX | Umur saat terlihat (menit) | FDV awal | FDV puncak | Kelipatan |
@@ -16,8 +16,8 @@
 | AFTERHOURS / SOL `AhxByG…` | pumpswap | 7.6 | $76,739 | $3,703,889 | 48.3× |
 | CATE / SOL `crTQkn…` | pumpswap | 1.3 | $7,824 | $225,549 | 28.8× |
 | Epstein Files / SOL `GiebZg…` | pump-fun | 4.5 | $5,455 | $155,387 | 28.5× |
+| OPCAT / WBTC `BJL6Ug…` | pumpswap | 2.2 | $33,138 | $845,954 | 25.5× |
 | Buffett / SOL `EhF3iX…` | pumpswap | 2.4 | $7,537 | $176,758 | 23.5× |
-| OPCAT / WBTC `BJL6Ug…` | pumpswap | 2.2 | $33,138 | $657,700 | 19.8× |
 | GCM / SOL `9nYQ76…` | pump-fun | 4.1 | $44,287 | $764,371 | 17.3× |
 | Jellykit / SOL `FqHviX…` | pumpswap | 5.3 | $10,612 | $172,971 | 16.3× |
 | Buffett / SOL `D1chnX…` | pumpswap | 2.0 | $7,919 | $125,098 | 15.8× |
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 368 (selesai 346, untung 99), modal Rp73,600,000, kembali Rp94,750,638; ACAK pita FDV/umur sama: posisi 320 (selesai 306, untung 19), modal Rp64,000,000, kembali Rp53,006,604
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 370 (selesai 346, untung 99), modal Rp74,000,000, kembali Rp95,047,996; ACAK pita FDV/umur sama: posisi 320 (selesai 306, untung 19), modal Rp64,000,000, kembali Rp53,006,604
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
