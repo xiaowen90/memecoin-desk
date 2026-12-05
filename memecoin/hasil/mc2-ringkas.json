@@ -1,23 +1,23 @@
 {
- "waktu": 1796415473.926688,
+ "waktu": 1796501253.9631357,
  "f0": {
-  "n_acak": 153,
-  "n_f0": 58,
+  "n_acak": 180,
+  "n_f0": 62,
   "acak": {
-   "n": 153,
-   "rata": -0.8224127028148734,
+   "n": 180,
+   "rata": -0.8387049698857593,
    "median": -1.0,
-   "x2": 0.0196078431372549,
-   "mati": 0.7124183006535948
+   "x2": 0.016666666666666666,
+   "mati": 0.7333333333333333
   },
   "f0": {
-   "n": 58,
-   "rata": -0.7996572187481498,
+   "n": 62,
+   "rata": -0.8090466033290664,
    "median": -1.0,
-   "x2": 0.017241379310344827,
-   "mati": 0.5344827586206896
+   "x2": 0.016129032258064516,
+   "mati": 0.5483870967741935
   },
-  "p": 0.3732626737326267,
+  "p": 0.3214678532146785,
   "paper-f0-posisi.csv": {
    "selesai": 71,
    "menang": 12,
@@ -31,41 +31,41 @@
    "menang_v4": 0
   },
   "paper-f0s-posisi.csv": {
-   "selesai": 290,
-   "menang": 94,
-   "exp": 0.5317058020204273,
-   "bersih_idr": 30838936.51718479,
-   "terbuka": 18,
-   "exp_koreksi": -0.2014117183644413,
-   "n_koreksi": 49,
-   "n_v4": 0,
-   "exp_v4": null,
-   "menang_v4": 0
+   "selesai": 346,
+   "menang": 99,
+   "exp": 0.33494409547501486,
+   "bersih_idr": 23178131.406871095,
+   "terbuka": 24,
+   "exp_koreksi": -0.28370421254235184,
+   "n_koreksi": 50,
+   "n_v4": 42,
+   "exp_v4": -0.7348011131846217,
+   "menang_v4": 2
   },
   "paper-acak-posisi.csv": {
-   "selesai": 295,
-   "menang": 18,
-   "exp": -0.11977530107566796,
-   "bersih_idr": -7066742.7634643745,
-   "terbuka": 13,
-   "exp_koreksi": -0.14877771074989996,
+   "selesai": 306,
+   "menang": 19,
+   "exp": -0.14070754235836141,
+   "bersih_idr": -8611301.592331683,
+   "terbuka": 14,
+   "exp_koreksi": -0.16866738175018636,
    "n_koreksi": 7,
-   "n_v4": 0,
-   "exp_v4": null,
+   "n_v4": 8,
+   "exp_v4": -0.9325228426340133,
    "menang_v4": 0
   }
  },
  "mc2": {
-  "berlabel": 370,
+  "berlabel": 520,
   "menang10": 2,
   "menang100": 0,
-  "mati": 322,
-  "total": 6104
+  "mati": 450,
+  "total": 7280
  },
  "mc3": {
-  "token_berlabel_dgn_trade": 158,
+  "token_berlabel_dgn_trade": 228,
   "pemenang_dgn_trade": 0,
-  "wallet": 10691,
+  "wallet": 15681,
   "kandidat": 0
  }
 }
