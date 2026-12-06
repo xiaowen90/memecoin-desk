@@ -1,11 +1,11 @@
-# MC1 status perekam memecoin (2026-12-06T17:31:56Z)
+# MC1 status perekam memecoin (2026-12-06T17:40:17Z)
 
-- Token dilacak: **3385** (baru run ini: 16); trade awal tersimpan: 2357 token (run ini 10)
-- Snapshot run ini: 1270/1305; panggilan GT 17, Dexscreener 44, gagal 3
-- Pool GT run ini: 69; dilewati: sudah dilacak 16, FDV < $5,000 35 (median $1,745), umur > 45 hari 2; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3410** (baru run ini: 25); trade awal tersimpan: 2366 token (run ini 9)
+- Snapshot run ini: 735/738; panggilan GT 22, Dexscreener 27, gagal 0
+- Pool GT run ini: 192; dilewati: sudah dilacak 33, FDV < $5,000 111 (median $1,837), umur > 45 hari 23; FDV kosong di GT 55 (diisi Dexscreener 55)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 101; token dengan harga maks dibersihkan: 10
+- Snapshot ditolak saringan kewajaran run ini: 59; token dengan harga maks dibersihkan: 10
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 14; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
@@ -32,7 +32,7 @@
 - Posisi: 71 (selesai 71, terbuka 0, selesai untung 12)
 - Modal terpakai Rp14,200,000; uang sudah kembali Rp9,327,897 (posisi terbuka belum dihitung); kas tersisa Rp127,897 dari modal Rp5,000,000
 
-- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 596 (selesai 568, untung 128), modal Rp119,200,000, kembali Rp111,496,465; ACAK pita FDV/umur sama: posisi 352 (selesai 338, untung 23), modal Rp70,400,000, kembali Rp55,465,129
+- Buku bayangan M6 (sejak 3 Des, tanpa batas kas; Rp200 rb per taruhan, exit identik): semua sinyal F0: posisi 596 (selesai 570, untung 128), modal Rp119,200,000, kembali Rp111,496,465; ACAK pita FDV/umur sama: posisi 352 (selesai 338, untung 23), modal Rp70,400,000, kembali Rp55,465,129
 
 | Waktu (UTC) | Token | Aksi | Harga | USD |
 |---|---|---|---|---|
