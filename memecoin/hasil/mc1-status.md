@@ -1,11 +1,11 @@
-# MC1 status perekam memecoin (2026-12-06T02:06:58Z)
+# MC1 status perekam memecoin (2026-12-06T02:21:58Z)
 
-- Token dilacak: **3098** (baru run ini: 27); trade awal tersimpan: 2251 token (run ini 14)
-- Snapshot run ini: 1170/1209; panggilan GT 27, Dexscreener 41, gagal 0
-- Pool GT run ini: 205; dilewati: sudah dilacak 27, FDV < $5,000 121 (median $1,658), umur > 45 hari 30; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3097** (baru run ini: 21); trade awal tersimpan: 2248 token (run ini 15)
+- Snapshot run ini: 1074/1095; panggilan GT 28, Dexscreener 37, gagal 0
+- Pool GT run ini: 161; dilewati: sudah dilacak 28, FDV < $5,000 82 (median $1,656), umur > 45 hari 30; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 94; token dengan harga maks dibersihkan: 9
+- Snapshot ditolak saringan kewajaran run ini: 91; token dengan harga maks dibersihkan: 9
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 15; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
@@ -16,12 +16,12 @@
 | Epstein Files / SOL `GiebZg…` | pump-fun | 4.5 | $5,455 | $155,387 | 28.5× |
 | Kibo / SOL `89RKZq…` | pumpswap | 5.4 | $7,596 | $215,316 | 28.3× |
 | OPCAT / WBTC `BJL6Ug…` | pumpswap | 2.2 | $33,138 | $845,954 | 25.5× |
+| SOL2.0 / SOL `2e6Vtn…` | pump-fun | 1.3 | $13,991 | $254,122 | 18.2× |
 | GCM / SOL `9nYQ76…` | pump-fun | 4.1 | $44,287 | $764,371 | 17.3× |
 | P=NIS / SOL `AGjzJ6…` | pumpswap | 4.2 | $9,713 | $152,997 | 15.8× |
 | Potatude / SOL `572jdV…` | pumpswap | 2.2 | $25,628 | $396,752 | 15.5× |
 | SQI / SOL `9NrYqx…` | pumpswap | 3.2 | $23,579 | $332,726 | 14.1× |
 | SLOP / SOL `SKa94x…` | pump-fun | 8.3 | $49,317 | $685,210 | 13.9× |
-| SOL2.0 / SOL `2e6Vtn…` | pump-fun | 1.3 | $13,991 | $190,549 | 13.6× |
 | NO / WBTC `YdfJ52…` | pump-fun | 2.5 | $24,587 | $322,851 | 13.1× |
 | Kibo / SOL `E7YFL9…` | pumpswap | 2.8 | $12,990 | $163,438 | 12.6× |
 | Jesus / SOL `FmYJ3J…` | pumpswap | 3.9 | $10,993 | $136,977 | 12.5× |
