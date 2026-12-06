@@ -1,11 +1,11 @@
-# MC1 status perekam memecoin (2026-12-06T06:19:51Z)
+# MC1 status perekam memecoin (2026-12-06T06:26:36Z)
 
-- Token dilacak: **3165** (baru run ini: 29); trade awal tersimpan: 2272 token (run ini 18)
-- Snapshot run ini: 1210/1253; panggilan GT 31, Dexscreener 42, gagal 0
-- Pool GT run ini: 228; dilewati: sudah dilacak 31, FDV < $5,000 139 (median $1,651), umur > 45 hari 29; FDV kosong di GT 0 (diisi Dexscreener 0)
+- Token dilacak: **3171** (baru run ini: 28); trade awal tersimpan: 2280 token (run ini 22)
+- Snapshot run ini: 720/728; panggilan GT 35, Dexscreener 25, gagal 0
+- Pool GT run ini: 199; dilewati: sudah dilacak 35, FDV < $5,000 107 (median $1,655), umur > 45 hari 29; FDV kosong di GT 0 (diisi Dexscreener 0)
 - Token dengan kelipatan ≥10× sejak pertama terlihat: 15 (dari 15 teratas)
 
-- Snapshot ditolak saringan kewajaran run ini: 95; token dengan harga maks dibersihkan: 10
+- Snapshot ditolak saringan kewajaran run ini: 55; token dengan harga maks dibersihkan: 10
 - Token dengan label tidak cocok (rasio harga vs FDV selisih ≥ 2×, tidak ditampilkan): 15; FDV awal > $50 jt pada umur < 60 menit dibuang run ini: 0
 ## 15 kenaikan terbesar sejak pertama terlihat (belum final; kelipatan = FDV puncak / FDV awal, hanya yang cocok dengan rasio harga)
 
